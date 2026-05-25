@@ -1,0 +1,860 @@
+{
+  "topics": [
+    {
+      "id": "basics",
+      "icon": "📦",
+      "color": "#0a84ff",
+      "bg": "rgba(10,132,255,0.15)",
+      "level": "beginner",
+      "badge": "hot",
+      "name": { "uz": "C++ Asoslari", "ru": "Основы C++", "en": "C++ Basics" },
+      "desc": { "uz": "O'zgaruvchilar, ma'lumot turlari, kiritish-chiqarish", "ru": "Переменные, типы данных, ввод-вывод", "en": "Variables, data types, I/O" },
+      "lessons": [
+        {
+          "id": "b1",
+          "title": { "uz": "C++ nima va nima uchun?", "ru": "Что такое C++ и зачем?", "en": "What is C++ and why?" },
+          "time": 8,
+          "steps": [
+            {
+              "title": { "uz": "Kirish", "ru": "Введение", "en": "Introduction" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>C++ nima?</h2><p class='lesson-text'>C++ — bu kuchli, tezkor, quyi darajali dasturlash tili bo'lib, 1983-yilda Bjarne Stroustrup tomonidan yaratilgan. U C tilining kengaytirilgan versiyasidir.</p><div class='lesson-note'><p>💡 C++ operatsion tizimlar, o'yinlar, brauzerlar va ko'plab zamonaviy dasturlarni yaratishda ishlatiladi.</p></div><p class='lesson-text'>C++ ishlatiladigan joylar:<br>• 🎮 O'yinlar (Unreal Engine, GTA, Call of Duty)<br>• 🖥️ Operatsion tizimlar (Windows kernel)<br>• 🌐 Brauzerlar (Chrome, Firefox)<br>• 🤖 Sun'iy intellekt va robotika<br>• 💹 Moliya tizimlari (HFT trading)</p>",
+                "ru": "<h2 class='lesson-section-title'>Что такое C++?</h2><p class='lesson-text'>C++ — мощный, быстрый язык программирования низкого уровня, созданный Бьёрном Страуструпом в 1983 году. Это расширенная версия языка C.</p><div class='lesson-note'><p>💡 C++ используется для создания операционных систем, игр, браузеров и множества современных программ.</p></div><p class='lesson-text'>Где применяется C++:<br>• 🎮 Игры (Unreal Engine, GTA, Call of Duty)<br>• 🖥️ Операционные системы<br>• 🌐 Браузеры (Chrome, Firefox)<br>• 🤖 ИИ и робототехника<br>• 💹 Финансовые системы</p>",
+                "en": "<h2 class='lesson-section-title'>What is C++?</h2><p class='lesson-text'>C++ is a powerful, fast, low-level programming language created by Bjarne Stroustrup in 1983. It is an extended version of the C language.</p><div class='lesson-note'><p>💡 C++ is used to create operating systems, games, browsers, and many modern applications.</p></div><p class='lesson-text'>Where C++ is used:<br>• 🎮 Games (Unreal Engine, GTA, Call of Duty)<br>• 🖥️ Operating systems (Windows kernel)<br>• 🌐 Browsers (Chrome, Firefox)<br>• 🤖 AI and robotics<br>• 💹 Financial systems (HFT trading)</p>"
+              }
+            },
+            {
+              "title": { "uz": "Birinchi dastur", "ru": "Первая программа", "en": "First program" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Birinchi C++ dastur</h2><p class='lesson-text'>Har qanday dasturlash tilini o'rganishda an'anaviy \"Salom, Dunyo!\" dasturini yozamiz:</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Salom, Dunyo!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>📌 <b>#include &lt;iostream&gt;</b> — kiritish/chiqarish kutubxonasini ulaydi<br>📌 <b>main()</b> — dastur shu yerdan boshlanadi<br>📌 <b>cout</b> — ekranga chiqarish uchun</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Первая программа на C++</h2><p class='lesson-text'>В изучении любого языка традиционно начинаем с \"Привет, мир!\":</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Привет, мир!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div><div class='lesson-note'><p>📌 <b>#include &lt;iostream&gt;</b> — подключает библиотеку ввода/вывода<br>📌 <b>main()</b> — точка входа программы<br>📌 <b>cout</b> — для вывода на экран</p></div>",
+                "en": "<h2 class='lesson-section-title'>First C++ program</h2><p class='lesson-text'>When learning any programming language, we traditionally start with a \"Hello, World!\" program:</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Hello, World!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div><div class='lesson-note'><p>📌 <b>#include &lt;iostream&gt;</b> — includes the I/O library<br>📌 <b>main()</b> — the program starts here<br>📌 <b>cout</b> — for printing to the screen</p></div>"
+              }
+            },
+            {
+              "title": { "uz": "Kompilatsiya", "ru": "Компиляция", "en": "Compilation" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Dasturni kompilyatsiya qilish</h2><p class='lesson-text'>C++ kompilyatsiya qilinadigan til. Bu degani, kodingiz avval mashina kodiga o'giriladi, keyin ishga tushiriladi.</p><div class='code-block'><div class='code-lang'>Terminal</div><pre><span class='cmt'># G++ kompilyator bilan</span>\ng++ -o hello hello.cpp\n\n<span class='cmt'># Dasturni ishga tushirish</span>\n./hello</pre></div><div class='lesson-warning'><p>⚠️ C++ har bir platformada kompilyatsiya qilinishi kerak. Windows uchun MinGW, Linux uchun GCC ishlatiladi.</p></div><p class='lesson-text'>Mashhur C++ IDE'lar: Visual Studio Code, CLion, Code::Blocks, Visual Studio</p>",
+                "ru": "<h2 class='lesson-section-title'>Компиляция программы</h2><p class='lesson-text'>C++ — компилируемый язык. Ваш код сначала преобразуется в машинный код, затем выполняется.</p><div class='code-block'><div class='code-lang'>Terminal</div><pre><span class='cmt'># С компилятором G++</span>\ng++ -o hello hello.cpp\n\n<span class='cmt'># Запуск программы</span>\n./hello</pre></div><div class='lesson-warning'><p>⚠️ C++ нужно компилировать на каждой платформе. MinGW для Windows, GCC для Linux.</p></div>",
+                "en": "<h2 class='lesson-section-title'>Compiling a program</h2><p class='lesson-text'>C++ is a compiled language. Your code is first translated into machine code, then executed.</p><div class='code-block'><div class='code-lang'>Terminal</div><pre><span class='cmt'># With G++ compiler</span>\ng++ -o hello hello.cpp\n\n<span class='cmt'># Run the program</span>\n./hello</pre></div><div class='lesson-warning'><p>⚠️ C++ must be compiled on each platform. MinGW for Windows, GCC for Linux.</p></div>"
+              }
+            },
+            {
+              "title": { "uz": "Izohlar (Comments)", "ru": "Комментарии", "en": "Comments" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Kod izohlari</h2><p class='lesson-text'>Izohlar — kompilyator o'qimaydigan, dasturchi uchun yozilgan tushuntirishlar.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Bu bir qatorli izoh</span>\n\n<span class='cmt'>/* Bu\n   ko'p qatorli\n   izoh */</span>\n\n<span class='type'>int</span> x = <span class='num'>5</span>; <span class='cmt'>// x — butun son o'zgaruvchi</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>💡 Yaxshi kod — o'z-o'zini tushuntiruvchi kod. Izohlar murakkab mantiqni tushuntirish uchun ishlatilsin.</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Комментарии в коде</h2><p class='lesson-text'>Комментарии — пояснения для программиста, которые компилятор игнорирует.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Однострочный комментарий</span>\n\n<span class='cmt'>/* Многострочный\n   комментарий */</span>\n\n<span class='type'>int</span> x = <span class='num'>5</span>; <span class='cmt'>// x — целочисленная переменная</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Code Comments</h2><p class='lesson-text'>Comments are explanations for programmers that the compiler ignores.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Single line comment</span>\n\n<span class='cmt'>/* Multi-line\n   comment */</span>\n\n<span class='type'>int</span> x = <span class='num'>5</span>; <span class='cmt'>// x is an integer variable</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b2",
+          "title": { "uz": "O'zgaruvchilar va ma'lumot turlari", "ru": "Переменные и типы данных", "en": "Variables & Data Types" },
+          "time": 12,
+          "steps": [
+            {
+              "title": { "uz": "O'zgaruvchilar", "ru": "Переменные", "en": "Variables" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>O'zgaruvchilar nima?</h2><p class='lesson-text'>O'zgaruvchi — ma'lumotni saqlash uchun xotira joyidir. C++ da har bir o'zgaruvchining turi aniq ko'rsatilishi kerak.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> yosh = <span class='num'>20</span>;\n<span class='type'>double</span> ish_haqi = <span class='num'>1500.50</span>;\n<span class='type'>char</span> harf = <span class='str'>'A'</span>;\n<span class='type'>bool</span> ishlamoqda = <span class='kw'>true</span>;\n<span class='type'>string</span> ism = <span class='str'>\"Ali\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>💡 C++ da o'zgaruvchilar e'lon qilinishidan oldin ishlatib bo'lmaydi.</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Что такое переменные?</h2><p class='lesson-text'>Переменная — место в памяти для хранения данных. В C++ тип каждой переменной должен быть указан явно.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> vozrast = <span class='num'>20</span>;\n<span class='type'>double</span> zarplata = <span class='num'>1500.50</span>;\n<span class='type'>char</span> bukva = <span class='str'>'A'</span>;\n<span class='type'>bool</span> rabotaet = <span class='kw'>true</span>;\n<span class='type'>string</span> imya = <span class='str'>\"Ali\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>What are variables?</h2><p class='lesson-text'>A variable is a memory location for storing data. In C++, the type of each variable must be explicitly specified.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> age = <span class='num'>20</span>;\n<span class='type'>double</span> salary = <span class='num'>1500.50</span>;\n<span class='type'>char</span> letter = <span class='str'>'A'</span>;\n<span class='type'>bool</span> isRunning = <span class='kw'>true</span>;\n<span class='type'>string</span> name = <span class='str'>\"Ali\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Ma'lumot turlari", "ru": "Типы данных", "en": "Data types" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Asosiy ma'lumot turlari</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Butun sonlar</span>\n<span class='type'>int</span>    a = <span class='num'>42</span>;          <span class='cmt'>// 4 bayt</span>\n<span class='type'>long</span>   b = <span class='num'>1000000000</span>; <span class='cmt'>// 8 bayt</span>\n<span class='type'>short</span>  c = <span class='num'>32767</span>;      <span class='cmt'>// 2 bayt</span>\n\n<span class='cmt'>// Haqiqiy sonlar</span>\n<span class='type'>float</span>  f = <span class='num'>3.14f</span>;\n<span class='type'>double</span> d = <span class='num'>3.14159</span>;\n\n<span class='cmt'>// Belgi va mantiqiy</span>\n<span class='type'>char</span>   ch = <span class='str'>'Z'</span>;\n<span class='type'>bool</span>   ok = <span class='kw'>false</span>;\n\n<span class='cmt'>// Matn</span>\n<span class='type'>string</span> s = <span class='str'>\"Salom!\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Основные типы данных</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span>    a = <span class='num'>42</span>;\n<span class='type'>long</span>   b = <span class='num'>1000000000</span>;\n<span class='type'>float</span>  f = <span class='num'>3.14f</span>;\n<span class='type'>double</span> d = <span class='num'>3.14159</span>;\n<span class='type'>char</span>   ch = <span class='str'>'Z'</span>;\n<span class='type'>bool</span>   ok = <span class='kw'>false</span>;\n<span class='type'>string</span> s = <span class='str'>\"Привет!\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Basic data types</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span>    a = <span class='num'>42</span>;\n<span class='type'>long</span>   b = <span class='num'>1000000000</span>;\n<span class='type'>float</span>  f = <span class='num'>3.14f</span>;\n<span class='type'>double</span> d = <span class='num'>3.14159</span>;\n<span class='type'>char</span>   ch = <span class='str'>'Z'</span>;\n<span class='type'>bool</span>   ok = <span class='kw'>false</span>;\n<span class='type'>string</span> s = <span class='str'>\"Hello!\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Konstantalar va auto", "ru": "Константы и auto", "en": "Constants and auto" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>const va auto</h2><p class='lesson-text'>const — o'zgartirib bo'lmaydigan o'zgaruvchi. auto — tur avtomatik aniqlanadi.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>const</span> <span class='type'>double</span> PI = <span class='num'>3.14159265</span>;\n<span class='kw'>const</span> <span class='type'>int</span> MAX = <span class='num'>100</span>;\n\n<span class='cmt'>// auto — kompilyator turni o'zi aniqlaydi</span>\n<span class='type'>auto</span> x = <span class='num'>42</span>;       <span class='cmt'>// int</span>\n<span class='type'>auto</span> y = <span class='num'>3.14</span>;     <span class='cmt'>// double</span>\n<span class='type'>auto</span> s = <span class='str'>\"Salom\"</span>; <span class='cmt'>// const char*</span>\n\n<span class='cmt'>// constexpr — kompilyatsiya vaqtida hisoblash</span>\n<span class='kw'>constexpr</span> <span class='type'>int</span> kvadrat(<span class='type'>int</span> n) { <span class='kw'>return</span> n * n; }\n<span class='type'>int</span> res = <span class='fn'>kvadrat</span>(<span class='num'>5</span>); <span class='cmt'>// 25</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-warning'><p>⚠️ const o'zgaruvchiga qayta qiymat berish xato bo'ladi — kompilyator ogohlantirib qo'yadi.</p></div>",
+                "ru": "<h2 class='lesson-section-title'>const и auto</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>const</span> <span class='type'>double</span> PI = <span class='num'>3.14159265</span>;\n<span class='kw'>const</span> <span class='type'>int</span> MAX = <span class='num'>100</span>;\n\n<span class='type'>auto</span> x = <span class='num'>42</span>;       <span class='cmt'>// int</span>\n<span class='type'>auto</span> y = <span class='num'>3.14</span>;     <span class='cmt'>// double</span>\n<span class='type'>auto</span> s = <span class='str'>\"Привет\"</span>;<span class='cmt'>// const char*</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>const and auto</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>const</span> <span class='type'>double</span> PI = <span class='num'>3.14159265</span>;\n<span class='kw'>const</span> <span class='type'>int</span> MAX = <span class='num'>100</span>;\n\n<span class='type'>auto</span> x = <span class='num'>42</span>;       <span class='cmt'>// int</span>\n<span class='type'>auto</span> y = <span class='num'>3.14</span>;     <span class='cmt'>// double</span>\n<span class='type'>auto</span> s = <span class='str'>\"Hello\"</span>; <span class='cmt'>// const char*</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Arifmetik amallar", "ru": "Арифметические операции", "en": "Arithmetic operations" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Arifmetik operatorlar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> a = <span class='num'>10</span>, b = <span class='num'>3</span>;\n\n<span class='cls'>cout</span> &lt;&lt; a + b;  <span class='cmt'>// 13  (qo'shish)</span>\n<span class='cls'>cout</span> &lt;&lt; a - b;  <span class='cmt'>// 7   (ayirish)</span>\n<span class='cls'>cout</span> &lt;&lt; a * b;  <span class='cmt'>// 30  (ko'paytirish)</span>\n<span class='cls'>cout</span> &lt;&lt; a / b;  <span class='cmt'>// 3   (bo'lish, butun)</span>\n<span class='cls'>cout</span> &lt;&lt; a % b;  <span class='cmt'>// 1   (qoldiq)</span>\n\n<span class='cmt'>// Inkrement va dekrement</span>\na++;   <span class='cmt'>// a = 11</span>\na--;   <span class='cmt'>// a = 10</span>\n++a;   <span class='cmt'>// a = 11 (prefix)</span>\na++;   <span class='cmt'>// a = 12 (postfix)</span>\n\n<span class='cmt'>// Qisqartma operatorlar</span>\na += <span class='num'>5</span>;  <span class='cmt'>// a = a + 5</span>\na *= <span class='num'>2</span>;  <span class='cmt'>// a = a * 2</span>\na /= <span class='num'>4</span>;  <span class='cmt'>// a = a / 4</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Арифметические операторы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> a = <span class='num'>10</span>, b = <span class='num'>3</span>;\n<span class='cls'>cout</span> &lt;&lt; a + b;  <span class='cmt'>// 13</span>\n<span class='cls'>cout</span> &lt;&lt; a - b;  <span class='cmt'>// 7</span>\n<span class='cls'>cout</span> &lt;&lt; a * b;  <span class='cmt'>// 30</span>\n<span class='cls'>cout</span> &lt;&lt; a / b;  <span class='cmt'>// 3</span>\n<span class='cls'>cout</span> &lt;&lt; a % b;  <span class='cmt'>// 1</span>\na++; a--; ++a;\na += <span class='num'>5</span>; a *= <span class='num'>2</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Arithmetic operators</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> a = <span class='num'>10</span>, b = <span class='num'>3</span>;\n<span class='cls'>cout</span> &lt;&lt; a + b;  <span class='cmt'>// 13</span>\n<span class='cls'>cout</span> &lt;&lt; a - b;  <span class='cmt'>// 7</span>\n<span class='cls'>cout</span> &lt;&lt; a * b;  <span class='cmt'>// 30</span>\n<span class='cls'>cout</span> &lt;&lt; a / b;  <span class='cmt'>// 3</span>\n<span class='cls'>cout</span> &lt;&lt; a % b;  <span class='cmt'>// 1</span>\na++; a--;\na += <span class='num'>5</span>; a *= <span class='num'>2</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b3",
+          "title": { "uz": "Kiritish va chiqarish", "ru": "Ввод и вывод", "en": "Input and Output" },
+          "time": 10,
+          "steps": [
+            {
+              "title": { "uz": "cin va cout", "ru": "cin и cout", "en": "cin and cout" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>cin va cout</h2><p class='lesson-text'>C++ da standart kiritish-chiqarish iostream kutubxonasi orqali amalga oshiriladi.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='type'>string</span> ism;\n    <span class='type'>int</span> yosh;\n\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Ismingizni kiriting: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; ism;\n\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Yoshingizni kiriting: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; yosh;\n\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Salom, \"</span> &lt;&lt; ism\n         &lt;&lt; <span class='str'>\"! Yoshingiz: \"</span> &lt;&lt; yosh &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>💡 Matnli satrlar uchun getline(cin, ism); ishlatiladi, u bo'shliqlarni ham o'qiydi.</p></div>",
+                "ru": "<h2 class='lesson-section-title'>cin и cout</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='type'>string</span> imya;\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Введите имя: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; imya;\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Привет, \"</span> &lt;&lt; imya &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>cin and cout</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='type'>string</span> name;\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Enter your name: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; name;\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Hello, \"</span> &lt;&lt; name &lt;&lt; <span class='cls'>endl</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Formatlash", "ru": "Форматирование", "en": "Formatting" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Chiqarishni formatlash</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iostream&gt;</span>\n<span class='pp'>#include</span> <span class='str'>&lt;iomanip&gt;</span>\n<span class='kw'>using namespace</span> <span class='cls'>std</span>;\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='type'>double</span> pi = <span class='num'>3.14159265</span>;\n\n    <span class='cmt'>// 2 ta kasr belgisi</span>\n    <span class='cls'>cout</span> &lt;&lt; fixed &lt;&lt; setprecision(<span class='num'>2</span>) &lt;&lt; pi;\n    <span class='cmt'>// 3.14</span>\n\n    <span class='cmt'>// Kenglik</span>\n    <span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>10</span>) &lt;&lt; pi;\n    <span class='cmt'>// \"      3.14\"</span>\n\n    <span class='cmt'>// Chapga tekislash</span>\n    <span class='cls'>cout</span> &lt;&lt; left &lt;&lt; setw(<span class='num'>10</span>) &lt;&lt; pi;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Форматирование вывода</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iomanip&gt;</span>\n<span class='type'>double</span> pi = <span class='num'>3.14159265</span>;\n<span class='cls'>cout</span> &lt;&lt; fixed &lt;&lt; setprecision(<span class='num'>2</span>) &lt;&lt; pi; <span class='cmt'>// 3.14</span>\n<span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>10</span>) &lt;&lt; pi; <span class='cmt'>// выравнивание</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Output formatting</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;iomanip&gt;</span>\n<span class='type'>double</span> pi = <span class='num'>3.14159265</span>;\n<span class='cls'>cout</span> &lt;&lt; fixed &lt;&lt; setprecision(<span class='num'>2</span>) &lt;&lt; pi; <span class='cmt'>// 3.14</span>\n<span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>10</span>) &lt;&lt; pi; <span class='cmt'>// width alignment</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "C++ qaysi yilda yaratilgan?", "ru": "В каком году создан C++?", "en": "In what year was C++ created?" },
+          "opts": { "uz": ["1975","1983","1991","2001"], "ru": ["1975","1983","1991","2001"], "en": ["1975","1983","1991","2001"] },
+          "correct": 1,
+          "explain": { "uz": "C++ 1983 yilda Bjarne Stroustrup tomonidan yaratilgan.", "ru": "C++ был создан в 1983 году.", "en": "C++ was created in 1983 by Bjarne Stroustrup." }
+        },
+        {
+          "q": { "uz": "C++ da butun son uchun qaysi tur ishlatiladi?", "ru": "Какой тип используется для целых чисел?", "en": "Which type is used for integers in C++?" },
+          "opts": { "uz": ["float","double","int","char"], "ru": ["float","double","int","char"], "en": ["float","double","int","char"] },
+          "correct": 2,
+          "explain": { "uz": "int — butun sonlar uchun asosiy tur.", "ru": "int — основной тип для целых чисел.", "en": "int is the basic type for integers." }
+        },
+        {
+          "q": { "uz": "cout nima uchun ishlatiladi?", "ru": "Для чего используется cout?", "en": "What is cout used for?" },
+          "opts": { "uz": ["Kiritish","Chiqarish","Hisoblash","Saqlash"], "ru": ["Ввод","Вывод","Вычисление","Хранение"], "en": ["Input","Output","Calculation","Storage"] },
+          "correct": 1,
+          "explain": { "uz": "cout — ma'lumotni ekranga chiqarish uchun.", "ru": "cout используется для вывода данных на экран.", "en": "cout is used to print data to the screen." }
+        },
+        {
+          "q": { "uz": "C++ da mantiqiy tur qanday nomlanadi?", "ru": "Как называется логический тип в C++?", "en": "What is the boolean type called in C++?" },
+          "opts": { "uz": ["boolean","Bool","bool","logic"], "ru": ["boolean","Bool","bool","logic"], "en": ["boolean","Bool","bool","logic"] },
+          "correct": 2,
+          "explain": { "uz": "bool turi true yoki false qiymat oladi.", "ru": "Тип bool принимает true или false.", "en": "The bool type takes true or false values." }
+        },
+        {
+          "q": { "uz": "main() funksiyasining qaytarish turi qanday?", "ru": "Какой тип возвращает функция main()?", "en": "What return type does main() have?" },
+          "opts": { "uz": ["void","bool","int","string"], "ru": ["void","bool","int","string"], "en": ["void","bool","int","string"] },
+          "correct": 2,
+          "explain": { "uz": "main() int qaytaradi. 0 — muvaffaqiyatli tugash.", "ru": "main() возвращает int. 0 — успешное завершение.", "en": "main() returns int. 0 means successful completion." }
+        },
+        {
+          "q": { "uz": "C++ da qaysi operator bo'limni bildiradi?", "ru": "Какой оператор обозначает остаток от деления?", "en": "Which operator gives the remainder of division?" },
+          "opts": { "uz": ["/","//","%","&"], "ru": ["/","//","%","&"], "en": ["/","//","%","&"] },
+          "correct": 2,
+          "explain": { "uz": "% — bo'lishdan qoldiq operatori. 10 % 3 = 1.", "ru": "% — оператор остатка. 10 % 3 = 1.", "en": "% is the modulo operator. 10 % 3 = 1." }
+        },
+        {
+          "q": { "uz": "double va float orasida qaysi aniqroq?", "ru": "Что точнее: double или float?", "en": "Which is more precise: double or float?" },
+          "opts": { "uz": ["float","double","Teng","int"], "ru": ["float","double","Одинаково","int"], "en": ["float","double","Same","int"] },
+          "correct": 1,
+          "explain": { "uz": "double 15 ta kasr belgisini, float esa 7 ta kasr belgisini saqlaydi.", "ru": "double хранит 15 знаков, float — 7.", "en": "double stores 15 decimal digits, float stores 7." }
+        },
+        {
+          "q": { "uz": "auto kalit so'zi nima uchun?", "ru": "Для чего используется ключевое слово auto?", "en": "What is the auto keyword for?" },
+          "opts": { "uz": ["Tsikl uchun","Tur avtomatik aniqlanadi","Avtomatik kompilyatsiya","Xotira ajratish"], "ru": ["Для цикла","Автоматическое определение типа","Автокомпиляция","Выделение памяти"], "en": ["For loops","Automatic type deduction","Auto-compilation","Memory allocation"] },
+          "correct": 1,
+          "explain": { "uz": "auto kompilyatorga turni o'zi aniqlashga ruxsat beradi.", "ru": "auto позволяет компилятору самому определить тип.", "en": "auto lets the compiler deduce the type automatically." }
+        },
+        {
+          "q": { "uz": "Faylga kiritish uchun qaysi header kerak?", "ru": "Какой заголовочный файл нужен для файлового ввода-вывода?", "en": "Which header is needed for file I/O?" },
+          "opts": { "uz": ["<iostream>","<fstream>","<cstdio>","<string>"], "ru": ["<iostream>","<fstream>","<cstdio>","<string>"], "en": ["<iostream>","<fstream>","<cstdio>","<string>"] },
+          "correct": 1,
+          "explain": { "uz": "<fstream> — fayl bilan ishlash uchun ishlatiladi.", "ru": "<fstream> используется для работы с файлами.", "en": "<fstream> is used for file input/output operations." }
+        },
+        {
+          "q": { "uz": "cin dan keyin qolgan satrni o'qish uchun?", "ru": "Как прочитать строку после cin?", "en": "How to read a full line after cin?" },
+          "opts": { "uz": ["cin>>s","getline(cin,s)","scanf(s)","cin.get(s)"], "ru": ["cin>>s","getline(cin,s)","scanf(s)","cin.get(s)"], "en": ["cin>>s","getline(cin,s)","scanf(s)","cin.get(s)"] },
+          "correct": 1,
+          "explain": { "uz": "getline(cin, s) — bo'shliqlar bilan birga satrni o'qiydi.", "ru": "getline(cin, s) читает строку вместе с пробелами.", "en": "getline(cin, s) reads a full line including spaces." }
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "icon": "🔀",
+      "color": "#30d158",
+      "bg": "rgba(48,209,88,0.15)",
+      "level": "beginner",
+      "badge": "",
+      "name": { "uz": "Shartlar va Tsikllar", "ru": "Условия и Циклы", "en": "Conditions & Loops" },
+      "desc": { "uz": "if/else, switch, for, while, do-while", "ru": "if/else, switch, for, while, do-while", "en": "if/else, switch, for, while, do-while" },
+      "lessons": [
+        {
+          "id": "c1",
+          "title": { "uz": "if/else shartlari", "ru": "Условия if/else", "en": "if/else conditions" },
+          "time": 10,
+          "steps": [
+            {
+              "title": { "uz": "if/else", "ru": "if/else", "en": "if/else" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Shartli operatorlar</h2><p class='lesson-text'>if/else — dasturda qarorlar qabul qilish uchun ishlatiladi.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> baho = <span class='num'>85</span>;\n\n<span class='kw'>if</span> (baho >= <span class='num'>90</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"A'lo!\"</span>;\n} <span class='kw'>else if</span> (baho >= <span class='num'>75</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Yaxshi!\"</span>;\n} <span class='kw'>else if</span> (baho >= <span class='num'>60</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Qoniqarli\"</span>;\n} <span class='kw'>else</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Qayta topshing\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Условные операторы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> ocenka = <span class='num'>85</span>;\n<span class='kw'>if</span> (ocenka >= <span class='num'>90</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Отлично!\"</span>;\n} <span class='kw'>else if</span> (ocenka >= <span class='num'>75</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Хорошо!\"</span>;\n} <span class='kw'>else</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Удовлетворительно\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Conditional statements</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> grade = <span class='num'>85</span>;\n<span class='kw'>if</span> (grade >= <span class='num'>90</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Excellent!\"</span>;\n} <span class='kw'>else if</span> (grade >= <span class='num'>75</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Good!\"</span>;\n} <span class='kw'>else</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Pass\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Mantiqiy operatorlar", "ru": "Логические операторы", "en": "Logical operators" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Mantiqiy operatorlar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> yosh = <span class='num'>25</span>;\n<span class='type'>bool</span> ishchi = <span class='kw'>true</span>;\n\n<span class='cmt'>// && — ikkalasi ham to'g'ri bo'lishi kerak</span>\n<span class='kw'>if</span> (yosh >= <span class='num'>18</span> && ishchi) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Kredit olish mumkin\"</span>;\n}\n\n<span class='cmt'>// || — biri to'g'ri bo'lsa yetarli</span>\n<span class='kw'>if</span> (yosh &lt; <span class='num'>16</span> || yosh > <span class='num'>65</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Imtiyozli narx\"</span>;\n}\n\n<span class='cmt'>// ! — inkor qilish</span>\n<span class='kw'>if</span> (!ishchi) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Ishsiz\"</span>;\n}\n\n<span class='cmt'>// Ternary operator</span>\n<span class='type'>string</span> holat = (yosh >= <span class='num'>18</span>) ? <span class='str'>\"Kattakon\"</span> : <span class='str'>\"Kichik\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Логические операторы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> vozrast = <span class='num'>25</span>;\n<span class='kw'>if</span> (vozrast >= <span class='num'>18</span> && vozrast &lt; <span class='num'>65</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Трудоспособный\"</span>;\n}\n<span class='cmt'>// || — ИЛИ, ! — НЕ</span>\n<span class='type'>string</span> s = (vozrast >= <span class='num'>18</span>) ? <span class='str'>\"Взрослый\"</span> : <span class='str'>\"Ребёнок\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Logical operators</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> age = <span class='num'>25</span>;\n<span class='kw'>if</span> (age >= <span class='num'>18</span> && age &lt; <span class='num'>65</span>) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Working age\"</span>;\n}\n<span class='type'>string</span> s = (age >= <span class='num'>18</span>) ? <span class='str'>\"Adult\"</span> : <span class='str'>\"Child\"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "switch", "ru": "switch", "en": "switch" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>switch operatori</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> kun = <span class='num'>3</span>;\n<span class='kw'>switch</span> (kun) {\n    <span class='kw'>case</span> <span class='num'>1</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Dushanba\"</span>;   <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>2</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Seshanba\"</span>;   <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>3</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Chorshanba\"</span>; <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>4</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Payshanba\"</span>;  <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>5</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Juma\"</span>;       <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>6</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Shanba\"</span>;    <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>7</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Yakshanba\"</span>; <span class='kw'>break</span>;\n    <span class='kw'>default</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Noto'g'ri\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-warning'><p>⚠️ break yo'q bo'lsa, keyingi case ham ishga tushadi (fall-through).</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Оператор switch</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> den = <span class='num'>3</span>;\n<span class='kw'>switch</span> (den) {\n    <span class='kw'>case</span> <span class='num'>1</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Понедельник\"</span>; <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>2</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Вторник\"</span>;     <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>3</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Среда\"</span>;        <span class='kw'>break</span>;\n    <span class='kw'>default</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Другой день\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>switch operator</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> day = <span class='num'>3</span>;\n<span class='kw'>switch</span> (day) {\n    <span class='kw'>case</span> <span class='num'>1</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Monday\"</span>;    <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>2</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Tuesday\"</span>;   <span class='kw'>break</span>;\n    <span class='kw'>case</span> <span class='num'>3</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Wednesday\"</span>; <span class='kw'>break</span>;\n    <span class='kw'>default</span>: <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Other\"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "title": { "uz": "Tsikllar: for, while, do-while", "ru": "Циклы: for, while, do-while", "en": "Loops: for, while, do-while" },
+          "time": 14,
+          "steps": [
+            {
+              "title": { "uz": "for tsikli", "ru": "Цикл for", "en": "for loop" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>for tsikli</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// 1 dan 10 gacha</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>10</span>; i++) {\n    <span class='cls'>cout</span> &lt;&lt; i &lt;&lt; <span class='str'>\" \"</span>;\n}\n\n<span class='cmt'>// Teskari</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>10</span>; i >= <span class='num'>1</span>; i--) {\n    <span class='cls'>cout</span> &lt;&lt; i &lt;&lt; <span class='str'>\" \"</span>;\n}\n\n<span class='cmt'>// Range-based (C++11)</span>\n<span class='type'>int</span> arr[] = {<span class='num'>10</span>, <span class='num'>20</span>, <span class='num'>30</span>, <span class='num'>40</span>};\n<span class='kw'>for</span> (<span class='type'>int</span> x : arr) {\n    <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Цикл for</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>10</span>; i++) {\n    <span class='cls'>cout</span> &lt;&lt; i &lt;&lt; <span class='str'>\" \"</span>;\n}\n\n<span class='type'>int</span> arr[] = {<span class='num'>10</span>, <span class='num'>20</span>, <span class='num'>30</span>};\n<span class='kw'>for</span> (<span class='type'>int</span> x : arr) {\n    <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>for loop</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>10</span>; i++) {\n    <span class='cls'>cout</span> &lt;&lt; i &lt;&lt; <span class='str'>\" \"</span>;\n}\n\n<span class='type'>int</span> arr[] = {<span class='num'>10</span>, <span class='num'>20</span>, <span class='num'>30</span>};\n<span class='kw'>for</span> (<span class='type'>int</span> x : arr) {\n    <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "while va do-while", "ru": "while и do-while", "en": "while and do-while" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>while va do-while</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// while — avval tekshiradi</span>\n<span class='type'>int</span> n = <span class='num'>1</span>;\n<span class='kw'>while</span> (n &lt;= <span class='num'>5</span>) {\n    <span class='cls'>cout</span> &lt;&lt; n++ &lt;&lt; <span class='str'>\" \"</span>;\n}\n\n<span class='cmt'>// do-while — kamida 1 marta ishlaydi</span>\n<span class='type'>int</span> son;\n<span class='kw'>do</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Musbat son kiriting: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; son;\n} <span class='kw'>while</span> (son &lt;= <span class='num'>0</span>);\n\n<span class='cmt'>// break va continue</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; <span class='num'>10</span>; i++) {\n    <span class='kw'>if</span> (i == <span class='num'>5</span>) <span class='kw'>break</span>;    <span class='cmt'>// to'xtat</span>\n    <span class='kw'>if</span> (i % <span class='num'>2</span> == <span class='num'>0</span>) <span class='kw'>continue</span>; <span class='cmt'>// o'tkazib yubor</span>\n    <span class='cls'>cout</span> &lt;&lt; i &lt;&lt; <span class='str'>\" \"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>while и do-while</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> n = <span class='num'>1</span>;\n<span class='kw'>while</span> (n &lt;= <span class='num'>5</span>) { <span class='cls'>cout</span> &lt;&lt; n++; }\n\n<span class='type'>int</span> son;\n<span class='kw'>do</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Введите положительное число: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; son;\n} <span class='kw'>while</span> (son &lt;= <span class='num'>0</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>while and do-while</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> n = <span class='num'>1</span>;\n<span class='kw'>while</span> (n &lt;= <span class='num'>5</span>) { <span class='cls'>cout</span> &lt;&lt; n++; }\n\n<span class='type'>int</span> num;\n<span class='kw'>do</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Enter positive: \"</span>;\n    <span class='cls'>cin</span> &gt;&gt; num;\n} <span class='kw'>while</span> (num &lt;= <span class='num'>0</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Ichma-ich tsikllar", "ru": "Вложенные циклы", "en": "Nested loops" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Ichma-ich tsikllar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Ko'paytirish jadvali</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>5</span>; i++) {\n    <span class='kw'>for</span> (<span class='type'>int</span> j = <span class='num'>1</span>; j &lt;= <span class='num'>5</span>; j++) {\n        <span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>4</span>) &lt;&lt; i * j;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}\n\n<span class='cmt'>// Uchburchak chiqarish</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>5</span>; i++) {\n    <span class='kw'>for</span> (<span class='type'>int</span> j = <span class='num'>0</span>; j &lt; i; j++) {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"* \"</span>;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Вложенные циклы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Таблица умножения</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>5</span>; i++) {\n    <span class='kw'>for</span> (<span class='type'>int</span> j = <span class='num'>1</span>; j &lt;= <span class='num'>5</span>; j++) {\n        <span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>4</span>) &lt;&lt; i * j;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Nested loops</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Multiplication table</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>1</span>; i &lt;= <span class='num'>5</span>; i++) {\n    <span class='kw'>for</span> (<span class='type'>int</span> j = <span class='num'>1</span>; j &lt;= <span class='num'>5</span>; j++) {\n        <span class='cls'>cout</span> &lt;&lt; setw(<span class='num'>4</span>) &lt;&lt; i * j;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "if shartida >= nimani anglatadi?", "ru": "Что означает >= в условии?", "en": "What does >= mean in a condition?" },
+          "opts": { "uz": ["Kichik yoki teng","Katta yoki teng","Teng","Katta"], "ru": ["Меньше или равно","Больше или равно","Равно","Больше"], "en": ["Less than or equal","Greater than or equal","Equal","Greater than"] },
+          "correct": 1,
+          "explain": { "uz": ">= katta yoki teng degani.", "ru": ">= означает больше или равно.", "en": ">= means greater than or equal." }
+        },
+        {
+          "q": { "uz": "for tsiklida break nima qiladi?", "ru": "Что делает break в цикле?", "en": "What does break do in a loop?" },
+          "opts": { "uz": ["Keyingi iteratsiyaga","Tsiklni to'xtatadi","Hech narsa","Qayta boshlaydi"], "ru": ["К следующей итерации","Останавливает цикл","Ничего","Перезапускает"], "en": ["Next iteration","Stops the loop","Nothing","Restarts"] },
+          "correct": 1,
+          "explain": { "uz": "break tsiklni to'liq to'xtatadi.", "ru": "break полностью останавливает цикл.", "en": "break completely stops the loop." }
+        },
+        {
+          "q": { "uz": "do-while va while farqi nima?", "ru": "В чём разница между do-while и while?", "en": "What is the difference between do-while and while?" },
+          "opts": { "uz": ["Farqi yo'q","do-while kamida 1 marta ishlaydi","while tezroq","do-while for ga o'xshash"], "ru": ["Нет разницы","do-while выполняется минимум 1 раз","while быстрее","do-while похож на for"], "en": ["No difference","do-while runs at least once","while is faster","do-while is like for"] },
+          "correct": 1,
+          "explain": { "uz": "do-while shart oxirida tekshiriladi, shuning uchun kamida 1 marta ishlaydi.", "ru": "do-while проверяет условие в конце, поэтому выполняется минимум 1 раз.", "en": "do-while checks the condition at the end, so it runs at least once." }
+        },
+        {
+          "q": { "uz": "continue operatori nima qiladi?", "ru": "Что делает оператор continue?", "en": "What does the continue operator do?" },
+          "opts": { "uz": ["Tsiklni to'xtatadi","Joriy iteratsiyani o'tkazib yuboradi","Tsiklni qayta boshlaydi","Funksiyadan chiqadi"], "ru": ["Останавливает цикл","Пропускает текущую итерацию","Перезапускает цикл","Выходит из функции"], "en": ["Stops the loop","Skips current iteration","Restarts loop","Exits function"] },
+          "correct": 1,
+          "explain": { "uz": "continue joriy iteratsiyani tugatib, keyingisiga o'tadi.", "ru": "continue завершает текущую итерацию и переходит к следующей.", "en": "continue ends the current iteration and moves to the next." }
+        },
+        {
+          "q": { "uz": "switch operatorida default nima uchun?", "ru": "Для чего используется default в switch?", "en": "What is default for in a switch?" },
+          "opts": { "uz": ["Birinchi case","Hech bir case mos kelmaganda","Oxirgi case","Majburiy emas"], "ru": ["Первый case","Когда нет совпадения","Последний case","Не обязательно"], "en": ["First case","When no case matches","Last case","Not required"] },
+          "correct": 1,
+          "explain": { "uz": "default — hech bir case mos kelmasa ishlaydigan blok.", "ru": "default выполняется, когда ни один case не совпал.", "en": "default runs when no case matches." }
+        },
+        {
+          "q": { "uz": "Cheksiz tsikl qanday yoziladi?", "ru": "Как написать бесконечный цикл?", "en": "How to write an infinite loop?" },
+          "opts": { "uz": ["for(;;)","while(true)","loop{}","Ikkalasi ham to'g'ri (for va while)"], "ru": ["for(;;)","while(true)","loop{}","Оба верны (for и while)"], "en": ["for(;;)","while(true)","loop{}","Both are correct (for and while)"] },
+          "correct": 3,
+          "explain": { "uz": "for(;;) va while(true) ikkalasi ham cheksiz tsikl yaratadi.", "ru": "for(;;) и while(true) оба создают бесконечный цикл.", "en": "for(;;) and while(true) both create infinite loops." }
+        },
+        {
+          "q": { "uz": "Ternary operator qanday ko'rinadi?", "ru": "Как выглядит тернарный оператор?", "en": "What does a ternary operator look like?" },
+          "opts": { "uz": ["a ? b : c","a : b ? c","if(a)b else c","a && b || c"], "ru": ["a ? b : c","a : b ? c","if(a)b else c","a && b || c"], "en": ["a ? b : c","a : b ? c","if(a)b else c","a && b || c"] },
+          "correct": 0,
+          "explain": { "uz": "Shart ? to'g'ri : noto'g'ri — ternary operator sintaksisi.", "ru": "condition ? true_val : false_val — синтаксис тернарного оператора.", "en": "condition ? true_val : false_val — ternary operator syntax." }
+        },
+        {
+          "q": { "uz": "C++ da mantiqiy VA operatori qanday yoziladi?", "ru": "Как записывается логическое И в C++?", "en": "How is logical AND written in C++?" },
+          "opts": { "uz": ["&","&&","AND","and"], "ru": ["&","&&","AND","and"], "en": ["&","&&","AND","and"] },
+          "correct": 1,
+          "explain": { "uz": "&& — mantiqiy VA (logical AND) operatori.", "ru": "&& — логический оператор И.", "en": "&& is the logical AND operator." }
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "icon": "⚡",
+      "color": "#ff9f0a",
+      "bg": "rgba(255,159,10,0.15)",
+      "level": "intermediate",
+      "badge": "new",
+      "name": { "uz": "Funksiyalar", "ru": "Функции", "en": "Functions" },
+      "desc": { "uz": "Funksiya yaratish, parametrlar, qaytarish qiymati, rekursiya", "ru": "Создание, параметры, возврат, рекурсия", "en": "Creation, parameters, return values, recursion" },
+      "lessons": [
+        {
+          "id": "f1",
+          "title": { "uz": "Funksiya asoslari", "ru": "Основы функций", "en": "Function basics" },
+          "time": 11,
+          "steps": [
+            {
+              "title": { "uz": "Funksiya nima?", "ru": "Что такое функция?", "en": "What is a function?" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Funksiyalar</h2><p class='lesson-text'>Funksiya — muayyan vazifani bajaradigan qayta ishlatiladigan kod bloki.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Funksiya e'lon qilish</span>\n<span class='type'>int</span> <span class='fn'>yig_im</span>(<span class='type'>int</span> a, <span class='type'>int</span> b) {\n    <span class='kw'>return</span> a + b;\n}\n\n<span class='cmt'>// void — qaytarish qiymati yo'q</span>\n<span class='type'>void</span> <span class='fn'>salomlash</span>(<span class='type'>string</span> ism) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Salom, \"</span> &lt;&lt; ism &lt;&lt; <span class='str'>\"!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n}\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='type'>int</span> natija = <span class='fn'>yig_im</span>(<span class='num'>5</span>, <span class='num'>3</span>);\n    <span class='cls'>cout</span> &lt;&lt; natija; <span class='cmt'>// 8</span>\n    <span class='fn'>salomlash</span>(<span class='str'>\"Ali\"</span>);\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>💡 DRY: Don't Repeat Yourself — bir xil kodni takrorlamang!</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Функции</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> <span class='fn'>summa</span>(<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a + b; }\n\n<span class='type'>void</span> <span class='fn'>privet</span>(<span class='type'>string</span> imya) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Привет, \"</span> &lt;&lt; imya &lt;&lt; <span class='str'>\"!\"</span>;\n}\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>summa</span>(<span class='num'>5</span>, <span class='num'>3</span>); <span class='cmt'>// 8</span>\n    <span class='fn'>privet</span>(<span class='str'>\"Ali\"</span>);\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Functions</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> <span class='fn'>sum</span>(<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a + b; }\n\n<span class='type'>void</span> <span class='fn'>greet</span>(<span class='type'>string</span> name) {\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Hello, \"</span> &lt;&lt; name &lt;&lt; <span class='str'>\"!\"</span>;\n}\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>sum</span>(<span class='num'>5</span>, <span class='num'>3</span>); <span class='cmt'>// 8</span>\n    <span class='fn'>greet</span>(<span class='str'>\"Ali\"</span>);\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Parametrlar va overloading", "ru": "Параметры и перегрузка", "en": "Parameters and overloading" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Overloading va default parametrlar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Default parametr</span>\n<span class='type'>void</span> <span class='fn'>chiziq</span>(<span class='type'>int</span> uzunlik = <span class='num'>20</span>, <span class='type'>char</span> belgi = <span class='str'>'-'</span>) {\n    <span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; uzunlik; i++)\n        <span class='cls'>cout</span> &lt;&lt; belgi;\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}\n\n<span class='cmt'>// Overloading — bir xil nom, har xil parametrlar</span>\n<span class='type'>int</span>    <span class='fn'>maydoni</span>(<span class='type'>int</span> a)             { <span class='kw'>return</span> a * a; }\n<span class='type'>double</span> <span class='fn'>maydoni</span>(<span class='type'>double</span> r)          { <span class='kw'>return</span> <span class='num'>3.14</span> * r * r; }\n<span class='type'>int</span>    <span class='fn'>maydoni</span>(<span class='type'>int</span> a, <span class='type'>int</span> b)     { <span class='kw'>return</span> a * b; }\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='fn'>chiziq</span>();           <span class='cmt'>// 20 ta '-'</span>\n    <span class='fn'>chiziq</span>(<span class='num'>10</span>, <span class='str'>'='</span>);  <span class='cmt'>// 10 ta '='</span>\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>maydoni</span>(<span class='num'>5</span>);     <span class='cmt'>// 25</span>\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>maydoni</span>(<span class='num'>3.0</span>);   <span class='cmt'>// 28.26</span>\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>maydoni</span>(<span class='num'>4</span>,<span class='num'>5</span>);   <span class='cmt'>// 20</span>\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Параметры и перегрузка</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Параметры по умолчанию</span>\n<span class='type'>void</span> <span class='fn'>liniya</span>(<span class='type'>int</span> len = <span class='num'>20</span>, <span class='type'>char</span> ch = <span class='str'>'-'</span>) {\n    <span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; len; i++) <span class='cls'>cout</span> &lt;&lt; ch;\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}\n\n<span class='cmt'>// Перегрузка</span>\n<span class='type'>int</span>    <span class='fn'>ploshhad</span>(<span class='type'>int</span> a)         { <span class='kw'>return</span> a*a; }\n<span class='type'>double</span> <span class='fn'>ploshhad</span>(<span class='type'>double</span> r)      { <span class='kw'>return</span> <span class='num'>3.14</span>*r*r; }\n<span class='type'>int</span>    <span class='fn'>ploshhad</span>(<span class='type'>int</span> a,<span class='type'>int</span> b)  { <span class='kw'>return</span> a*b; }</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Parameters and overloading</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Default parameters</span>\n<span class='type'>void</span> <span class='fn'>line</span>(<span class='type'>int</span> len = <span class='num'>20</span>, <span class='type'>char</span> ch = <span class='str'>'-'</span>) {\n    <span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; len; i++) <span class='cls'>cout</span> &lt;&lt; ch;\n}\n\n<span class='cmt'>// Overloading</span>\n<span class='type'>int</span>    <span class='fn'>area</span>(<span class='type'>int</span> a)        { <span class='kw'>return</span> a*a; }\n<span class='type'>double</span> <span class='fn'>area</span>(<span class='type'>double</span> r)    { <span class='kw'>return</span> <span class='num'>3.14</span>*r*r; }\n<span class='type'>int</span>    <span class='fn'>area</span>(<span class='type'>int</span> a,<span class='type'>int</span> b){ <span class='kw'>return</span> a*b; }</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Rekursiya", "ru": "Рекурсия", "en": "Recursion" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Rekursiya</h2><p class='lesson-text'>Rekursiya — funksiyaning o'zini o'zi chaqirishi. To'g'ri qo'llanilsa juda kuchli vosita!</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Faktorial: n! = n * (n-1)!</span>\n<span class='type'>long long</span> <span class='fn'>faktorial</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> <span class='num'>1</span>; <span class='cmt'>// asosiy holat</span>\n    <span class='kw'>return</span> n * <span class='fn'>faktorial</span>(n - <span class='num'>1</span>);\n}\n\n<span class='cmt'>// Fibonachchi</span>\n<span class='type'>int</span> <span class='fn'>fib</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> n;\n    <span class='kw'>return</span> <span class='fn'>fib</span>(n-<span class='num'>1</span>) + <span class='fn'>fib</span>(n-<span class='num'>2</span>);\n}\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>faktorial</span>(<span class='num'>10</span>); <span class='cmt'>// 3628800</span>\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>fib</span>(<span class='num'>10</span>);       <span class='cmt'>// 55</span>\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-warning'><p>⚠️ Rekursiyada asosiy holat (base case) bo'lmaса, stek toshadi (stack overflow)!</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Рекурсия</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>long long</span> <span class='fn'>factorial</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> <span class='num'>1</span>;\n    <span class='kw'>return</span> n * <span class='fn'>factorial</span>(n - <span class='num'>1</span>);\n}\n\n<span class='type'>int</span> <span class='fn'>fib</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> n;\n    <span class='kw'>return</span> <span class='fn'>fib</span>(n-<span class='num'>1</span>) + <span class='fn'>fib</span>(n-<span class='num'>2</span>);\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Recursion</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>long long</span> <span class='fn'>factorial</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> <span class='num'>1</span>;\n    <span class='kw'>return</span> n * <span class='fn'>factorial</span>(n - <span class='num'>1</span>);\n}\n\n<span class='type'>int</span> <span class='fn'>fib</span>(<span class='type'>int</span> n) {\n    <span class='kw'>if</span> (n &lt;= <span class='num'>1</span>) <span class='kw'>return</span> n;\n    <span class='kw'>return</span> <span class='fn'>fib</span>(n-<span class='num'>1</span>) + <span class='fn'>fib</span>(n-<span class='num'>2</span>);\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        },
+        {
+          "id": "f2",
+          "title": { "uz": "Lambda va higher-order funksiyalar", "ru": "Lambda и функции высшего порядка", "en": "Lambda and higher-order functions" },
+          "time": 13,
+          "steps": [
+            {
+              "title": { "uz": "Lambda funksiyalar", "ru": "Лямбда-функции", "en": "Lambda functions" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Lambda funksiyalar (C++11)</h2><p class='lesson-text'>Lambda — nomi bo'lmagan anonim funksiya. Qisqa, bir joyda ishlatiladigan funksiyalar uchun qulay.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;algorithm&gt;</span>\n<span class='pp'>#include</span> <span class='str'>&lt;vector&gt;</span>\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cmt'>// Oddiy lambda</span>\n    <span class='type'>auto</span> salom = []() {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Salom!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    };\n    <span class='fn'>salom</span>();\n\n    <span class='cmt'>// Parametrli lambda</span>\n    <span class='type'>auto</span> qo_sh = [](<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a + b; };\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>qo_sh</span>(<span class='num'>3</span>, <span class='num'>4</span>); <span class='cmt'>// 7</span>\n\n    <span class='cmt'>// sort bilan lambda</span>\n    vector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>, <span class='num'>2</span>, <span class='num'>8</span>, <span class='num'>1</span>};\n    sort(v.<span class='fn'>begin</span>(), v.<span class='fn'>end</span>(),\n         [](<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a &gt; b; }); <span class='cmt'>// kamayish</span>\n\n    <span class='cmt'>// Capture: tashqi o'zgaruvchini ushlash</span>\n    <span class='type'>int</span> k = <span class='num'>10</span>;\n    <span class='type'>auto</span> ko_payt = [k](<span class='type'>int</span> x) { <span class='kw'>return</span> x * k; };\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>ko_payt</span>(<span class='num'>5</span>); <span class='cmt'>// 50</span>\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Лямбда-функции (C++11)</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>auto</span> hello = []() { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Привет!\"</span>; };\n<span class='fn'>hello</span>();\n\n<span class='type'>auto</span> add = [](<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a+b; };\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>add</span>(<span class='num'>3</span>, <span class='num'>4</span>); <span class='cmt'>// 7</span>\n\nvector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>,<span class='num'>2</span>,<span class='num'>8</span>,<span class='num'>1</span>};\nsort(v.<span class='fn'>begin</span>(),v.<span class='fn'>end</span>(),[](<span class='type'>int</span> a,<span class='type'>int</span> b){<span class='kw'>return</span> a>b;});</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Lambda functions (C++11)</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>auto</span> hello = []() { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Hello!\"</span>; };\n<span class='fn'>hello</span>();\n\n<span class='type'>auto</span> add = [](<span class='type'>int</span> a, <span class='type'>int</span> b) { <span class='kw'>return</span> a+b; };\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>add</span>(<span class='num'>3</span>, <span class='num'>4</span>); <span class='cmt'>// 7</span>\n\nvector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>,<span class='num'>2</span>,<span class='num'>8</span>,<span class='num'>1</span>};\nsort(v.<span class='fn'>begin</span>(),v.<span class='fn'>end</span>(),[](<span class='type'>int</span> a,<span class='type'>int</span> b){<span class='kw'>return</span> a>b;});</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "Funksiyada void nima degani?", "ru": "Что означает void в функции?", "en": "What does void mean in a function?" },
+          "opts": { "uz": ["Qaytarish qiymati yo'q","Funksiya bo'sh","Xato bor","Parametr yo'q"], "ru": ["Нет возвращаемого значения","Функция пустая","Есть ошибка","Нет параметров"], "en": ["No return value","Function is empty","There's an error","No parameters"] },
+          "correct": 0,
+          "explain": { "uz": "void qaytarish qiymati yo'qligini bildiradi.", "ru": "void означает отсутствие возвращаемого значения.", "en": "void means no return value." }
+        },
+        {
+          "q": { "uz": "Funksiya overloading nima?", "ru": "Что такое перегрузка функций?", "en": "What is function overloading?" },
+          "opts": { "uz": ["Funksiya xatosi","Bir xil nomda har xil parametrli funksiyalar","Rekursiya","Funksiyani qayta chaqirish"], "ru": ["Ошибка функции","Функции с одним именем, но разными параметрами","Рекурсия","Повторный вызов"], "en": ["Function error","Functions with same name but different parameters","Recursion","Calling again"] },
+          "correct": 1,
+          "explain": { "uz": "Overloading — bir xil nomda, har xil parametrlarda funksiyalar yaratish.", "ru": "Перегрузка — создание функций с одним именем, но разными параметрами.", "en": "Overloading is creating functions with the same name but different parameters." }
+        },
+        {
+          "q": { "uz": "Rekursiyada base case nima uchun kerak?", "ru": "Зачем нужен базовый случай в рекурсии?", "en": "Why is a base case needed in recursion?" },
+          "opts": { "uz": ["Tezroq ishlash uchun","Cheksiz chaqirilishni oldini olish","Xotira tejash","Parametrlarni tekshirish"], "ru": ["Для быстрой работы","Предотвращение бесконечного вызова","Экономия памяти","Проверка параметров"], "en": ["For speed","Prevent infinite calls","Save memory","Check parameters"] },
+          "correct": 1,
+          "explain": { "uz": "Base case yo'q bo'lsa, funksiya cheksiz o'zini chaqiradi va stek to'lib ketadi.", "ru": "Без базового случая функция вызывает себя бесконечно — переполнение стека.", "en": "Without a base case, the function calls itself infinitely — stack overflow." }
+        },
+        {
+          "q": { "uz": "Lambda funksiya qaysi C++ versiyasida qo'shilgan?", "ru": "В какой версии C++ добавлены лямбды?", "en": "In which C++ version were lambdas added?" },
+          "opts": { "uz": ["C++98","C++03","C++11","C++20"], "ru": ["C++98","C++03","C++11","C++20"], "en": ["C++98","C++03","C++11","C++20"] },
+          "correct": 2,
+          "explain": { "uz": "Lambda funksiyalar C++11 da qo'shilgan.", "ru": "Лямбда-функции добавлены в C++11.", "en": "Lambda functions were added in C++11." }
+        },
+        {
+          "q": { "uz": "Default parametr qaysi joyda yoziladi?", "ru": "Где указывается параметр по умолчанию?", "en": "Where is a default parameter specified?" },
+          "opts": { "uz": ["Chaqiruvda","Funksiya tanasida","Funksiya imzosida","Headerda"], "ru": ["В вызове","В теле функции","В сигнатуре функции","В заголовке"], "en": ["At the call site","In function body","In function signature","In header"] },
+          "correct": 2,
+          "explain": { "uz": "Default parametr funksiya imzosida (deklaratsiyasida) ko'rsatiladi.", "ru": "Параметр по умолчанию указывается в сигнатуре (объявлении) функции.", "en": "Default parameters are specified in the function signature (declaration)." }
+        },
+        {
+          "q": { "uz": "10! (10 faktorial) qancha?", "ru": "Чему равно 10! (10 факториал)?", "en": "What is 10! (10 factorial)?" },
+          "opts": { "uz": ["100","1000","3628800","362880"], "ru": ["100","1000","3628800","362880"], "en": ["100","1000","3628800","362880"] },
+          "correct": 2,
+          "explain": { "uz": "10! = 10×9×8×...×1 = 3,628,800", "ru": "10! = 10×9×8×...×1 = 3 628 800", "en": "10! = 10×9×8×...×1 = 3,628,800" }
+        }
+      ]
+    },
+    {
+      "id": "arrays",
+      "icon": "📋",
+      "color": "#bf5af2",
+      "bg": "rgba(191,90,242,0.15)",
+      "level": "intermediate",
+      "badge": "",
+      "name": { "uz": "Massivlar va Satrlar", "ru": "Массивы и Строки", "en": "Arrays & Strings" },
+      "desc": { "uz": "Array, string, 2D massiv, STL string metodlari", "ru": "Array, string, 2D массив, методы STL string", "en": "Array, string, 2D array, STL string methods" },
+      "lessons": [
+        {
+          "id": "a1",
+          "title": { "uz": "Massivlar", "ru": "Массивы", "en": "Arrays" },
+          "time": 10,
+          "steps": [
+            {
+              "title": { "uz": "Array nima?", "ru": "Что такое массив?", "en": "What is an array?" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Massivlar</h2><p class='lesson-text'>Massiv — bir xil turdagi ma'lumotlar to'plami. Indeks 0 dan boshlanadi.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// E'lon va initsializatsiya</span>\n<span class='type'>int</span> baholar[<span class='num'>5</span>] = {<span class='num'>90</span>, <span class='num'>85</span>, <span class='num'>78</span>, <span class='num'>92</span>, <span class='num'>88</span>};\n\n<span class='cmt'>// Elementlarga murojaat</span>\n<span class='cls'>cout</span> &lt;&lt; baholar[<span class='num'>0</span>]; <span class='cmt'>// 90</span>\n<span class='cls'>cout</span> &lt;&lt; baholar[<span class='num'>4</span>]; <span class='cmt'>// 88</span>\n\n<span class='cmt'>// O'zgartirish</span>\nbaholar[<span class='num'>2</span>] = <span class='num'>95</span>;\n\n<span class='cmt'>// Massiv o'lchami</span>\n<span class='type'>int</span> n = <span class='kw'>sizeof</span>(baholar) / <span class='kw'>sizeof</span>(baholar[<span class='num'>0</span>]); <span class='cmt'>// 5</span>\n\n<span class='cmt'>// Aylanib chiqish</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; n; i++) {\n    <span class='cls'>cout</span> &lt;&lt; baholar[i] &lt;&lt; <span class='str'>\" \"</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Массивы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> ocenki[<span class='num'>5</span>] = {<span class='num'>90</span>, <span class='num'>85</span>, <span class='num'>78</span>, <span class='num'>92</span>, <span class='num'>88</span>};\n<span class='cls'>cout</span> &lt;&lt; ocenki[<span class='num'>0</span>]; <span class='cmt'>// 90</span>\n<span class='type'>int</span> n = <span class='kw'>sizeof</span>(ocenki)/<span class='kw'>sizeof</span>(ocenki[<span class='num'>0</span>]);\n<span class='kw'>for</span>(<span class='type'>int</span> i=<span class='num'>0</span>; i&lt;n; i++) <span class='cls'>cout</span> &lt;&lt; ocenki[i];</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Arrays</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> grades[<span class='num'>5</span>] = {<span class='num'>90</span>, <span class='num'>85</span>, <span class='num'>78</span>, <span class='num'>92</span>, <span class='num'>88</span>};\n<span class='cls'>cout</span> &lt;&lt; grades[<span class='num'>0</span>]; <span class='cmt'>// 90</span>\n<span class='type'>int</span> n = <span class='kw'>sizeof</span>(grades)/<span class='kw'>sizeof</span>(grades[<span class='num'>0</span>]);\n<span class='kw'>for</span>(<span class='type'>int</span> i=<span class='num'>0</span>; i&lt;n; i++) <span class='cls'>cout</span> &lt;&lt; grades[i];</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "2D massivlar", "ru": "2D массивы", "en": "2D Arrays" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Ikki o'lchovli massivlar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// 3x3 matritsa</span>\n<span class='type'>int</span> matritsa[<span class='num'>3</span>][<span class='num'>3</span>] = {\n    {<span class='num'>1</span>, <span class='num'>2</span>, <span class='num'>3</span>},\n    {<span class='num'>4</span>, <span class='num'>5</span>, <span class='num'>6</span>},\n    {<span class='num'>7</span>, <span class='num'>8</span>, <span class='num'>9</span>}\n};\n\n<span class='cmt'>// Murojaat: matritsa[qator][ustun]</span>\n<span class='cls'>cout</span> &lt;&lt; matritsa[<span class='num'>1</span>][<span class='num'>2</span>]; <span class='cmt'>// 6</span>\n\n<span class='cmt'>// Ichma-ich tsikl bilan chiqarish</span>\n<span class='kw'>for</span> (<span class='type'>int</span> i = <span class='num'>0</span>; i &lt; <span class='num'>3</span>; i++) {\n    <span class='kw'>for</span> (<span class='type'>int</span> j = <span class='num'>0</span>; j &lt; <span class='num'>3</span>; j++) {\n        <span class='cls'>cout</span> &lt;&lt; matritsa[i][j] &lt;&lt; <span class='str'>\"\\t\"</span>;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>endl</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Двумерные массивы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> matrica[<span class='num'>3</span>][<span class='num'>3</span>] = {\n    {<span class='num'>1</span>,<span class='num'>2</span>,<span class='num'>3</span>}, {<span class='num'>4</span>,<span class='num'>5</span>,<span class='num'>6</span>}, {<span class='num'>7</span>,<span class='num'>8</span>,<span class='num'>9</span>}\n};\n<span class='cls'>cout</span> &lt;&lt; matrica[<span class='num'>1</span>][<span class='num'>2</span>]; <span class='cmt'>// 6</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>2D Arrays</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> matrix[<span class='num'>3</span>][<span class='num'>3</span>] = {\n    {<span class='num'>1</span>,<span class='num'>2</span>,<span class='num'>3</span>}, {<span class='num'>4</span>,<span class='num'>5</span>,<span class='num'>6</span>}, {<span class='num'>7</span>,<span class='num'>8</span>,<span class='num'>9</span>}\n};\n<span class='cls'>cout</span> &lt;&lt; matrix[<span class='num'>1</span>][<span class='num'>2</span>]; <span class='cmt'>// 6</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Satrlar (string)", "ru": "Строки (string)", "en": "Strings" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>std::string</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;string&gt;</span>\n\n<span class='type'>string</span> s1 = <span class='str'>\"Salom\"</span>;\n<span class='type'>string</span> s2 = <span class='str'>\"Dunyo\"</span>;\n\n<span class='cmt'>// Birlashtirish</span>\n<span class='type'>string</span> s3 = s1 + <span class='str'>\", \"</span> + s2 + <span class='str'>\"!\"</span>;\n<span class='cls'>cout</span> &lt;&lt; s3; <span class='cmt'>// Salom, Dunyo!</span>\n\n<span class='cmt'>// Uzunlik</span>\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>length</span>(); <span class='cmt'>// 5</span>\n\n<span class='cmt'>// Qism satr</span>\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>substr</span>(<span class='num'>0</span>, <span class='num'>3</span>); <span class='cmt'>// Sal</span>\n\n<span class='cmt'>// Qidirish</span>\n<span class='type'>int</span> pos = s3.<span class='fn'>find</span>(<span class='str'>\"Dunyo\"</span>);\n<span class='cls'>cout</span> &lt;&lt; pos; <span class='cmt'>// 7</span>\n\n<span class='cmt'>// Almashtirish</span>\ns3.<span class='fn'>replace</span>(<span class='num'>7</span>, <span class='num'>5</span>, <span class='str'>\"C++\"</span>);\n\n<span class='cmt'>// Katta/kichik harf</span>\n<span class='cmt'>// (algorithm kutubxonasidan)</span>\ntransform(s1.<span class='fn'>begin</span>(), s1.<span class='fn'>end</span>(), s1.<span class='fn'>begin</span>(), toupper);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>std::string</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>string</span> s1 = <span class='str'>\"Привет\"</span>;\n<span class='type'>string</span> s2 = <span class='str'>\"Мир\"</span>;\n<span class='type'>string</span> s3 = s1 + <span class='str'>\", \"</span> + s2;\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>length</span>();  <span class='cmt'>// 6</span>\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>substr</span>(<span class='num'>0</span>,<span class='num'>3</span>); <span class='cmt'>// При</span>\n<span class='type'>int</span> pos = s3.<span class='fn'>find</span>(<span class='str'>\"Мир\"</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>std::string</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>string</span> s1 = <span class='str'>\"Hello\"</span>;\n<span class='type'>string</span> s2 = <span class='str'>\"World\"</span>;\n<span class='type'>string</span> s3 = s1 + <span class='str'>\", \"</span> + s2;\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>length</span>();     <span class='cmt'>// 5</span>\n<span class='cls'>cout</span> &lt;&lt; s1.<span class='fn'>substr</span>(<span class='num'>0</span>,<span class='num'>3</span>); <span class='cmt'>// Hel</span>\n<span class='type'>int</span> pos = s3.<span class='fn'>find</span>(<span class='str'>\"World\"</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "C++ da massiv indeksi nechidan boshlanadi?", "ru": "С какого индекса начинается массив?", "en": "From what index does an array start?" },
+          "opts": { "uz": ["0","1","-1","Ixtiyoriy"], "ru": ["0","1","-1","Произвольного"], "en": ["0","1","-1","Arbitrary"] },
+          "correct": 0,
+          "explain": { "uz": "C++ da massiv indekslari 0 dan boshlanadi.", "ru": "В C++ индексы массивов начинаются с 0.", "en": "In C++, array indices start from 0." }
+        },
+        {
+          "q": { "uz": "int arr[5] massivining oxirgi elementi qaysi indeksda?", "ru": "Каков индекс последнего элемента массива int arr[5]?", "en": "What is the last index of int arr[5]?" },
+          "opts": { "uz": ["5","4","6","3"], "ru": ["5","4","6","3"], "en": ["5","4","6","3"] },
+          "correct": 1,
+          "explain": { "uz": "5 elementli massivda oxirgi indeks 4 (0,1,2,3,4).", "ru": "В массиве из 5 элементов последний индекс 4.", "en": "In a 5-element array, the last index is 4." }
+        },
+        {
+          "q": { "uz": "string ning uzunligini qanday topiladi?", "ru": "Как найти длину строки string?", "en": "How to find the length of a string?" },
+          "opts": { "uz": ["s.size()","s.length()","len(s)","Ikkalasi ham to'g'ri (size va length)"], "ru": ["s.size()","s.length()","len(s)","Оба верны (size и length)"], "en": ["s.size()","s.length()","len(s)","Both correct (size and length)"] },
+          "correct": 3,
+          "explain": { "uz": "size() va length() ikkalasi ham string uzunligini qaytaradi.", "ru": "size() и length() оба возвращают длину строки.", "en": "Both size() and length() return the string length." }
+        },
+        {
+          "q": { "uz": "2D massivda [2][3] nima?", "ru": "Что означает [2][3] в 2D массиве?", "en": "What does [2][3] mean in a 2D array?" },
+          "opts": { "uz": ["2-ustun, 3-qator","2-qator, 3-ustun","6-element","3-qator, 2-ustun"], "ru": ["2-й столбец, 3-я строка","2-я строка, 3-й столбец","6-й элемент","3-я строка, 2-й столбец"], "en": ["2nd column, 3rd row","2nd row, 3rd column","6th element","3rd row, 2nd column"] },
+          "correct": 1,
+          "explain": { "uz": "[satr][ustun] tartibida: 2-qator (0 dan), 3-ustun (0 dan).", "ru": "[строка][столбец]: 2-я строка, 3-й столбец (с 0).", "en": "[row][column]: 2nd row, 3rd column (0-indexed)." }
+        },
+        {
+          "q": { "uz": "string.find() topilmasa nima qaytaradi?", "ru": "Что возвращает string.find() если не нашло?", "en": "What does string.find() return if not found?" },
+          "opts": { "uz": ["-1","0","null","string::npos"], "ru": ["-1","0","null","string::npos"], "en": ["-1","0","null","string::npos"] },
+          "correct": 3,
+          "explain": { "uz": "string::npos — topilmagan holda qaytariladigan maxsus qiymat.", "ru": "string::npos — специальное значение, возвращаемое при неудаче поиска.", "en": "string::npos is the special value returned when find() fails." }
+        },
+        {
+          "q": { "uz": "sizeof(arr)/sizeof(arr[0]) nima beradi?", "ru": "Что даёт sizeof(arr)/sizeof(arr[0])?", "en": "What does sizeof(arr)/sizeof(arr[0]) give?" },
+          "opts": { "uz": ["Massiv o'lchami (baytda)","Massiv elementlari soni","Birinchi element","Massiv turi"], "ru": ["Размер массива (в байтах)","Количество элементов","Первый элемент","Тип массива"], "en": ["Array size (bytes)","Number of elements","First element","Array type"] },
+          "correct": 1,
+          "explain": { "uz": "Bu formula massivdagi elementlar sonini hisoblaydi.", "ru": "Эта формула вычисляет количество элементов в массиве.", "en": "This formula calculates the number of elements in the array." }
+        }
+      ]
+    },
+    {
+      "id": "pointers",
+      "icon": "🔮",
+      "color": "#ff453a",
+      "bg": "rgba(255,69,58,0.15)",
+      "level": "advanced",
+      "badge": "hot",
+      "name": { "uz": "Pointerlar", "ru": "Указатели", "en": "Pointers" },
+      "desc": { "uz": "Pointer, reference, xotira boshqaruvi, smart pointer", "ru": "Указатели, ссылки, управление памятью, умные указатели", "en": "Pointers, references, memory management, smart pointers" },
+      "lessons": [
+        {
+          "id": "p1",
+          "title": { "uz": "Pointer asoslari", "ru": "Основы указателей", "en": "Pointer basics" },
+          "time": 15,
+          "steps": [
+            {
+              "title": { "uz": "Pointer nima?", "ru": "Что такое указатель?", "en": "What is a pointer?" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Pointerlar</h2><p class='lesson-text'>Pointer — xotira manzilini saqlovchi o'zgaruvchi. C++ ning eng kuchli va xavfli xususiyatlaridan biri.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> son = <span class='num'>42</span>;\n<span class='type'>int</span>* ptr = &amp;son; <span class='cmt'>// & — manzil olish operatori</span>\n\n<span class='cls'>cout</span> &lt;&lt; son;    <span class='cmt'>// 42   (qiymat)</span>\n<span class='cls'>cout</span> &lt;&lt; &amp;son;   <span class='cmt'>// 0x7f (xotira manzili)</span>\n<span class='cls'>cout</span> &lt;&lt; ptr;    <span class='cmt'>// 0x7f (bir xil manzil)</span>\n<span class='cls'>cout</span> &lt;&lt; *ptr;   <span class='cmt'>// 42   (* — dereferencing)</span>\n\n<span class='cmt'>// Pointer orqali qiymat o'zgartirish</span>\n*ptr = <span class='num'>100</span>;\n<span class='cls'>cout</span> &lt;&lt; son;    <span class='cmt'>// 100</span>\n\n<span class='cmt'>// Null pointer</span>\n<span class='type'>int</span>* nullPtr = <span class='kw'>nullptr</span>;\n<span class='kw'>if</span> (nullPtr != <span class='kw'>nullptr</span>) {\n    <span class='cls'>cout</span> &lt;&lt; *nullPtr; <span class='cmt'>// xavfli!</span>\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-warning'><p>⚠️ Null pointer dereferencing — eng keng tarqalgan C++ xatolaridan biri. Har doim tekshiring!</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Указатели</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> chislo = <span class='num'>42</span>;\n<span class='type'>int</span>* ptr = &amp;chislo;\n\n<span class='cls'>cout</span> &lt;&lt; chislo;  <span class='cmt'>// 42</span>\n<span class='cls'>cout</span> &lt;&lt; ptr;     <span class='cmt'>// адрес</span>\n<span class='cls'>cout</span> &lt;&lt; *ptr;    <span class='cmt'>// 42 (разыменование)</span>\n*ptr = <span class='num'>100</span>;\n<span class='cls'>cout</span> &lt;&lt; chislo;  <span class='cmt'>// 100</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Pointers</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> number = <span class='num'>42</span>;\n<span class='type'>int</span>* ptr = &amp;number;\n\n<span class='cls'>cout</span> &lt;&lt; number;  <span class='cmt'>// 42</span>\n<span class='cls'>cout</span> &lt;&lt; ptr;     <span class='cmt'>// memory address</span>\n<span class='cls'>cout</span> &lt;&lt; *ptr;    <span class='cmt'>// 42 (dereference)</span>\n*ptr = <span class='num'>100</span>;\n<span class='cls'>cout</span> &lt;&lt; number;  <span class='cmt'>// 100</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Reference va dinamik xotira", "ru": "Ссылки и динамическая память", "en": "References and dynamic memory" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Reference va new/delete</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Reference — taxallusboy pointer</span>\n<span class='type'>int</span> a = <span class='num'>10</span>;\n<span class='type'>int</span>&amp; ref = a; <span class='cmt'>// ref = a ning taxallusi</span>\nref = <span class='num'>20</span>;\n<span class='cls'>cout</span> &lt;&lt; a; <span class='cmt'>// 20</span>\n\n<span class='cmt'>// Dinamik xotira ajratish</span>\n<span class='type'>int</span>* p = <span class='kw'>new</span> <span class='type'>int</span>(<span class='num'>42</span>);\n<span class='cls'>cout</span> &lt;&lt; *p; <span class='cmt'>// 42</span>\n<span class='kw'>delete</span> p;  <span class='cmt'>// xotirani ozod qilish</span>\np = <span class='kw'>nullptr</span>; <span class='cmt'>// xavfsiz</span>\n\n<span class='cmt'>// Massiv uchun</span>\n<span class='type'>int</span>* arr = <span class='kw'>new</span> <span class='type'>int</span>[<span class='num'>10</span>];\n<span class='cmt'>// ... ishlatish</span>\n<span class='kw'>delete</span>[] arr; <span class='cmt'>// [] muhim!</span>\n\n<span class='cmt'>// Smart pointer (C++11) — avtomatik o'chiradi</span>\n<span class='pp'>#include</span> <span class='str'>&lt;memory&gt;</span>\nunique_ptr&lt;<span class='type'>int</span>&gt; sp = make_unique&lt;<span class='type'>int</span>&gt;(<span class='num'>42</span>);\n<span class='cls'>cout</span> &lt;&lt; *sp; <span class='cmt'>// avtomatik o'chiriladi</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Ссылки и new/delete</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> a = <span class='num'>10</span>;\n<span class='type'>int</span>&amp; ref = a;\nref = <span class='num'>20</span>;\n<span class='cls'>cout</span> &lt;&lt; a; <span class='cmt'>// 20</span>\n\n<span class='type'>int</span>* p = <span class='kw'>new</span> <span class='type'>int</span>(<span class='num'>42</span>);\n<span class='cls'>cout</span> &lt;&lt; *p;\n<span class='kw'>delete</span> p; p = <span class='kw'>nullptr</span>;\n\nunique_ptr&lt;<span class='type'>int</span>&gt; sp = make_unique&lt;<span class='type'>int</span>&gt;(<span class='num'>42</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>References and new/delete</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>int</span> a = <span class='num'>10</span>;\n<span class='type'>int</span>&amp; ref = a;\nref = <span class='num'>20</span>;\n<span class='cls'>cout</span> &lt;&lt; a; <span class='cmt'>// 20</span>\n\n<span class='type'>int</span>* p = <span class='kw'>new</span> <span class='type'>int</span>(<span class='num'>42</span>);\n<span class='cls'>cout</span> &lt;&lt; *p;\n<span class='kw'>delete</span> p; p = <span class='kw'>nullptr</span>;\n\nunique_ptr&lt;<span class='type'>int</span>&gt; sp = make_unique&lt;<span class='type'>int</span>&gt;(<span class='num'>42</span>);</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "int* ptr nima degan ma'noni anglatadi?", "ru": "Что означает int* ptr?", "en": "What does int* ptr mean?" },
+          "opts": { "uz": ["int ko'paytmasi","int ga pointer","int massivi","int qiymati"], "ru": ["Умножение на int","Указатель на int","Массив int","Значение int"], "en": ["Multiply by int","Pointer to int","Array of int","Integer value"] },
+          "correct": 1,
+          "explain": { "uz": "int* — int turga ko'rsatuvchi pointer.", "ru": "int* — указатель на тип int.", "en": "int* is a pointer to an integer." }
+        },
+        {
+          "q": { "uz": "* operatori pointerlarda nima qiladi?", "ru": "Что делает оператор * с указателем?", "en": "What does the * operator do with a pointer?" },
+          "opts": { "uz": ["Ko'paytiradi","Manzilni oladi","Dereferencing — qiymatga murojaat","Pointer yaratadi"], "ru": ["Умножает","Берёт адрес","Разыменовывает — обращается к значению","Создаёт указатель"], "en": ["Multiplies","Takes address","Dereferences — accesses value","Creates pointer"] },
+          "correct": 2,
+          "explain": { "uz": "*ptr — pointer orqali qiymatga murojaat (dereferencing).", "ru": "*ptr — разыменование, обращение к значению через указатель.", "en": "*ptr dereferences the pointer to access the value." }
+        },
+        {
+          "q": { "uz": "& operatori o'zgaruvchi oldida nima qiladi?", "ru": "Что делает & перед переменной?", "en": "What does & before a variable do?" },
+          "opts": { "uz": ["Mantiqiy VA","Xotira manzilini beradi","Reference yaratadi","Ikkilamchi operatsiya"], "ru": ["Логическое И","Даёт адрес памяти","Создаёт ссылку","Побитовая операция"], "en": ["Logical AND","Returns memory address","Creates reference","Bitwise AND"] },
+          "correct": 1,
+          "explain": { "uz": "&a — a o'zgaruvchining xotira manzilini qaytaradi.", "ru": "&a возвращает адрес памяти переменной a.", "en": "&a returns the memory address of variable a." }
+        },
+        {
+          "q": { "uz": "new kalit so'zi nima qiladi?", "ru": "Что делает ключевое слово new?", "en": "What does the new keyword do?" },
+          "opts": { "uz": ["Yangi fayl yaratadi","Dinamik xotira ajratadi","O'zgaruvchi yaratadi","Funksiya chaqiradi"], "ru": ["Создаёт файл","Выделяет динамическую память","Создаёт переменную","Вызывает функцию"], "en": ["Creates a file","Allocates dynamic memory","Creates a variable","Calls a function"] },
+          "correct": 1,
+          "explain": { "uz": "new — heap (dinamik) xotirasidan joy ajratadi.", "ru": "new выделяет память в куче (динамическая память).", "en": "new allocates memory from the heap (dynamic memory)." }
+        },
+        {
+          "q": { "uz": "Dinamik massivni o'chirish uchun?", "ru": "Как удалить динамический массив?", "en": "How to delete a dynamic array?" },
+          "opts": { "uz": ["delete ptr","delete[] ptr","free(ptr)","remove(ptr)"], "ru": ["delete ptr","delete[] ptr","free(ptr)","remove(ptr)"], "en": ["delete ptr","delete[] ptr","free(ptr)","remove(ptr)"] },
+          "correct": 1,
+          "explain": { "uz": "Massiv uchun delete[] ishlatilishi kerak, aks holda xotira muammosi yuzaga keladi.", "ru": "Для массива нужно delete[], иначе утечка памяти.", "en": "For arrays, delete[] must be used, otherwise memory leak." }
+        },
+        {
+          "q": { "uz": "nullptr nima?", "ru": "Что такое nullptr?", "en": "What is nullptr?" },
+          "opts": { "uz": ["Bo'sh string","0 ga teng butun son","Hech narsani ko'rsatmaydigan pointer","Noto'g'ri pointer"], "ru": ["Пустая строка","Целое число 0","Указатель, не указывающий ни на что","Неверный указатель"], "en": ["Empty string","Integer 0","Pointer pointing to nothing","Invalid pointer"] },
+          "correct": 2,
+          "explain": { "uz": "nullptr — C++11 da qo'shilgan null pointer konstantasi.", "ru": "nullptr — константа нулевого указателя, добавлена в C++11.", "en": "nullptr is the null pointer constant added in C++11." }
+        }
+      ]
+    },
+    {
+      "id": "oop",
+      "icon": "🏗️",
+      "color": "#40c8e0",
+      "bg": "rgba(64,200,224,0.15)",
+      "level": "advanced",
+      "badge": "",
+      "name": { "uz": "OOP: Sinflar", "ru": "ООП: Классы", "en": "OOP: Classes" },
+      "desc": { "uz": "Class, object, encapsulation, inheritance, polymorphism", "ru": "Класс, объект, инкапсуляция, наследование, полиморфизм", "en": "Class, object, encapsulation, inheritance, polymorphism" },
+      "lessons": [
+        {
+          "id": "o1",
+          "title": { "uz": "Sinf va ob'ekt", "ru": "Класс и объект", "en": "Class and object" },
+          "time": 18,
+          "steps": [
+            {
+              "title": { "uz": "Class yaratish", "ru": "Создание класса", "en": "Creating a class" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>OOP</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Talaba</span> {\n<span class='kw'>private</span>:\n    <span class='type'>string</span> ism;\n    <span class='type'>int</span>    yosh;\n    <span class='type'>double</span> gpa;\n\n<span class='kw'>public</span>:\n    <span class='cmt'>// Konstruktor</span>\n    <span class='fn'>Talaba</span>(<span class='type'>string</span> i, <span class='type'>int</span> y, <span class='type'>double</span> g)\n        : ism(i), yosh(y), gpa(g) {}\n\n    <span class='cmt'>// Getter metodlar</span>\n    <span class='type'>string</span> <span class='fn'>getIsm</span>()  { <span class='kw'>return</span> ism; }\n    <span class='type'>int</span>    <span class='fn'>getYosh</span>() { <span class='kw'>return</span> yosh; }\n    <span class='type'>double</span> <span class='fn'>getGpa</span>()  { <span class='kw'>return</span> gpa; }\n\n    <span class='cmt'>// Metod</span>\n    <span class='type'>void</span> <span class='fn'>tanishtir</span>() <span class='kw'>const</span> {\n        <span class='cls'>cout</span> &lt;&lt; ism &lt;&lt; <span class='str'>\", \"</span> &lt;&lt; yosh\n             &lt;&lt; <span class='str'>\", GPA: \"</span> &lt;&lt; gpa &lt;&lt; <span class='cls'>endl</span>;\n    }\n\n    <span class='cmt'>// Statik metod</span>\n    <span class='kw'>static</span> <span class='type'>string</span> <span class='fn'>fakultet</span>() {\n        <span class='kw'>return</span> <span class='str'>\"Informatika\"</span>;\n    }\n};\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>Talaba</span> t1(<span class='str'>\"Ali\"</span>, <span class='num'>20</span>, <span class='num'>3.8</span>);\n    t1.<span class='fn'>tanishtir</span>();\n    <span class='cls'>cout</span> &lt;&lt; <span class='cls'>Talaba</span>::<span class='fn'>fakultet</span>();\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>ООП: Классы</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Student</span> {\n<span class='kw'>private</span>:\n    <span class='type'>string</span> imya;\n    <span class='type'>int</span> vozrast;\n<span class='kw'>public</span>:\n    <span class='fn'>Student</span>(<span class='type'>string</span> i, <span class='type'>int</span> v) : imya(i), vozrast(v) {}\n    <span class='type'>void</span> <span class='fn'>info</span>() { <span class='cls'>cout</span> &lt;&lt; imya &lt;&lt; <span class='str'>\", \"</span> &lt;&lt; vozrast; }\n};\n\n<span class='cls'>Student</span> s1(<span class='str'>\"Ali\"</span>, <span class='num'>20</span>);\ns1.<span class='fn'>info</span>();</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>OOP: Classes</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Student</span> {\n<span class='kw'>private</span>:\n    <span class='type'>string</span> name;\n    <span class='type'>int</span> age;\n<span class='kw'>public</span>:\n    <span class='fn'>Student</span>(<span class='type'>string</span> n, <span class='type'>int</span> a) : name(n), age(a) {}\n    <span class='type'>void</span> <span class='fn'>info</span>() { <span class='cls'>cout</span> &lt;&lt; name &lt;&lt; <span class='str'>\", \"</span> &lt;&lt; age; }\n};\n\n<span class='cls'>Student</span> s1(<span class='str'>\"Ali\"</span>, <span class='num'>20</span>);\ns1.<span class='fn'>info</span>();</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "Meros (Inheritance)", "ru": "Наследование", "en": "Inheritance" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Meros olish</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Hayvon</span> {\n<span class='kw'>public</span>:\n    <span class='type'>string</span> ism;\n    <span class='type'>int</span> yosh;\n\n    <span class='fn'>Hayvon</span>(<span class='type'>string</span> i, <span class='type'>int</span> y) : ism(i), yosh(y) {}\n\n    <span class='kw'>virtual</span> <span class='type'>void</span> <span class='fn'>tovush</span>() {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"...\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    }\n\n    <span class='type'>void</span> <span class='fn'>info</span>() {\n        <span class='cls'>cout</span> &lt;&lt; ism &lt;&lt; <span class='str'>\", \"</span> &lt;&lt; yosh &lt;&lt; <span class='str'>\" yosh\"</span>;\n    }\n};\n\n<span class='kw'>class</span> <span class='cls'>It</span> : <span class='kw'>public</span> <span class='cls'>Hayvon</span> {\n<span class='kw'>public</span>:\n    <span class='fn'>It</span>(<span class='type'>string</span> i, <span class='type'>int</span> y) : <span class='cls'>Hayvon</span>(i, y) {}\n\n    <span class='kw'>void</span> <span class='fn'>tovush</span>() <span class='kw'>override</span> {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Vov! Vov!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    }\n};\n\n<span class='kw'>class</span> <span class='cls'>Mushuk</span> : <span class='kw'>public</span> <span class='cls'>Hayvon</span> {\n<span class='kw'>public</span>:\n    <span class='fn'>Mushuk</span>(<span class='type'>string</span> i, <span class='type'>int</span> y) : <span class='cls'>Hayvon</span>(i, y) {}\n\n    <span class='kw'>void</span> <span class='fn'>tovush</span>() <span class='kw'>override</span> {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Miyov!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    }\n};\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='cls'>Hayvon</span>* h1 = <span class='kw'>new</span> <span class='cls'>It</span>(<span class='str'>\"Rex\"</span>, <span class='num'>3</span>);\n    <span class='cls'>Hayvon</span>* h2 = <span class='kw'>new</span> <span class='cls'>Mushuk</span>(<span class='str'>\"Mimi\"</span>, <span class='num'>2</span>);\n    h1-&gt;<span class='fn'>tovush</span>(); <span class='cmt'>// Vov! Vov! (polimorfizm)</span>\n    h2-&gt;<span class='fn'>tovush</span>(); <span class='cmt'>// Miyov!</span>\n    <span class='kw'>delete</span> h1; <span class='kw'>delete</span> h2;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Наследование</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Animal</span> {\n<span class='kw'>public</span>:\n    <span class='type'>string</span> name;\n    <span class='kw'>virtual</span> <span class='type'>void</span> <span class='fn'>sound</span>() { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"...\"</span>; }\n};\n<span class='kw'>class</span> <span class='cls'>Dog</span> : <span class='kw'>public</span> <span class='cls'>Animal</span> {\n<span class='kw'>public</span>:\n    <span class='type'>void</span> <span class='fn'>sound</span>() <span class='kw'>override</span> { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Гав!\"</span>; }\n};</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Inheritance</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>class</span> <span class='cls'>Animal</span> {\n<span class='kw'>public</span>:\n    <span class='type'>string</span> name;\n    <span class='kw'>virtual</span> <span class='type'>void</span> <span class='fn'>sound</span>() { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"...\"</span>; }\n};\n<span class='kw'>class</span> <span class='cls'>Dog</span> : <span class='kw'>public</span> <span class='cls'>Animal</span> {\n<span class='kw'>public</span>:\n    <span class='type'>void</span> <span class='fn'>sound</span>() <span class='kw'>override</span> { <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Woof!\"</span>; }\n};</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "OOP da encapsulation nima?", "ru": "Что такое инкапсуляция в ООП?", "en": "What is encapsulation in OOP?" },
+          "opts": { "uz": ["Kodni yashirish","Ma'lumot va metodlarni birlashtirish","Meros olish","Ko'p shakllilik"], "ru": ["Скрытие кода","Объединение данных и методов","Наследование","Полиморфизм"], "en": ["Hiding code","Combining data and methods","Inheritance","Polymorphism"] },
+          "correct": 1,
+          "explain": { "uz": "Encapsulation — ma'lumot va metodlarni bitta sinfda birlashtiradi.", "ru": "Инкапсуляция объединяет данные и методы в одном классе.", "en": "Encapsulation combines data and methods in one class." }
+        },
+        {
+          "q": { "uz": "C++ da sinfda private qism nima uchun?", "ru": "Для чего нужна секция private в классе?", "en": "What is the private section for in a class?" },
+          "opts": { "uz": ["Tezroq ishlash","Tashqaridan ko'rinmasligi uchun","Meros uchun","Statik metodlar uchun"], "ru": ["Для скорости","Чтобы скрыть от внешнего кода","Для наследования","Для статических методов"], "en": ["For speed","To hide from external code","For inheritance","For static methods"] },
+          "correct": 1,
+          "explain": { "uz": "private — tashqi koddan yashirish, faqat sinf ichidan murojaat qilish.", "ru": "private скрывает от внешнего кода; доступ только изнутри класса.", "en": "private hides from external code; accessible only from within the class." }
+        },
+        {
+          "q": { "uz": "virtual kalit so'zi nima uchun?", "ru": "Для чего используется virtual?", "en": "What is virtual used for?" },
+          "opts": { "uz": ["Tezroq chaqirish","Polimorfizmni ta'minlash","Klass abstractligi","Destruktor uchun"], "ru": ["Быстрый вызов","Обеспечение полиморфизма","Абстрактность","Для деструктора"], "en": ["Faster call","Enable polymorphism","Class abstraction","For destructor"] },
+          "correct": 1,
+          "explain": { "uz": "virtual — runtime polimorfizmni ta'minlaydi (kechiktirilgan bog'lash).", "ru": "virtual обеспечивает полиморфизм во время выполнения (позднее связывание).", "en": "virtual enables runtime polymorphism (late binding)." }
+        },
+        {
+          "q": { "uz": "override kalit so'zi nima uchun?", "ru": "Зачем нужно ключевое слово override?", "en": "What is the override keyword for?" },
+          "opts": { "uz": ["Yangi metod yaratish","Ota sinf metodini qayta yozish","Metodni o'chirish","Konstruktor uchun"], "ru": ["Создать новый метод","Переопределить метод родителя","Удалить метод","Для конструктора"], "en": ["Create new method","Redefine parent method","Delete method","For constructor"] },
+          "correct": 1,
+          "explain": { "uz": "override — avlod sinf ota sinf virtual metodini qayta yozishini bildiradi.", "ru": "override указывает, что метод переопределяет виртуальный метод родителя.", "en": "override indicates that a method redefines a virtual method from the parent." }
+        },
+        {
+          "q": { "uz": "Konstruktor nima?", "ru": "Что такое конструктор?", "en": "What is a constructor?" },
+          "opts": { "uz": ["Sinf o'chiruvchi","Sinf nomi bilan bir xil nom, ob'ekt yaratilganda chaqiriladi","Statik metod","Destruktor taxallusi"], "ru": ["Удалитель класса","Метод с именем класса, вызывается при создании объекта","Статический метод","Псевдоним деструктора"], "en": ["Class destroyer","Method with class name, called when object created","Static method","Destructor alias"] },
+          "correct": 1,
+          "explain": { "uz": "Konstruktor — ob'ekt yaratilganda avtomatik chaqiriladigan maxsus metod.", "ru": "Конструктор — специальный метод, автоматически вызываемый при создании объекта.", "en": "A constructor is a special method automatically called when an object is created." }
+        },
+        {
+          "q": { "uz": "C++ da ko'p meros olish (multiple inheritance) mavjudmi?", "ru": "Существует ли множественное наследование в C++?", "en": "Does C++ support multiple inheritance?" },
+          "opts": { "uz": ["Yo'q","Ha, faqat 2 ta","Ha, cheklovsiz","Faqat interfeyslarda"], "ru": ["Нет","Да, только 2","Да, без ограничений","Только для интерфейсов"], "en": ["No","Yes, only 2","Yes, unlimited","Only for interfaces"] },
+          "correct": 2,
+          "explain": { "uz": "C++ ko'p meros olishni qo'llab-quvvatlaydi. Java va C# dan farqli.", "ru": "C++ поддерживает множественное наследование, в отличие от Java и C#.", "en": "C++ supports multiple inheritance, unlike Java and C#." }
+        }
+      ]
+    },
+    {
+      "id": "stl",
+      "icon": "🧰",
+      "color": "#5e5ce6",
+      "bg": "rgba(94,92,230,0.15)",
+      "level": "advanced",
+      "badge": "new",
+      "name": { "uz": "STL — Standart Kutubxona", "ru": "STL — Стандартная библиотека", "en": "STL — Standard Library" },
+      "desc": { "uz": "vector, map, set, queue, stack, algorithm", "ru": "vector, map, set, queue, stack, algorithm", "en": "vector, map, set, queue, stack, algorithm" },
+      "lessons": [
+        {
+          "id": "s1",
+          "title": { "uz": "vector va map", "ru": "vector и map", "en": "vector and map" },
+          "time": 16,
+          "steps": [
+            {
+              "title": { "uz": "std::vector", "ru": "std::vector", "en": "std::vector" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>std::vector</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;vector&gt;</span>\n<span class='pp'>#include</span> <span class='str'>&lt;algorithm&gt;</span>\n\nvector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>, <span class='num'>2</span>, <span class='num'>8</span>, <span class='num'>1</span>, <span class='num'>9</span>};\n\nv.<span class='fn'>push_back</span>(<span class='num'>3</span>);    <span class='cmt'>// Qo'shish</span>\nv.<span class='fn'>pop_back</span>();      <span class='cmt'>// O'chirish</span>\nv.<span class='fn'>insert</span>(v.<span class='fn'>begin</span>(), <span class='num'>0</span>); <span class='cmt'>// Boshiga qo'shish</span>\nv.<span class='fn'>erase</span>(v.<span class='fn'>begin</span>());  <span class='cmt'>// Boshini o'chirish</span>\n\n<span class='fn'>sort</span>(v.<span class='fn'>begin</span>(), v.<span class='fn'>end</span>()); <span class='cmt'>// O'sish tartibida</span>\n<span class='fn'>reverse</span>(v.<span class='fn'>begin</span>(), v.<span class='fn'>end</span>()); <span class='cmt'>// Teskari</span>\n\n<span class='cls'>cout</span> &lt;&lt; v.<span class='fn'>size</span>();    <span class='cmt'>// o'lcham</span>\n<span class='cls'>cout</span> &lt;&lt; v.<span class='fn'>front</span>(); <span class='cmt'>// birinchi</span>\n<span class='cls'>cout</span> &lt;&lt; v.<span class='fn'>back</span>();  <span class='cmt'>// oxirgi</span>\n\n<span class='kw'>for</span> (<span class='type'>auto</span> x : v) <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>std::vector</h2><div class='code-block'><div class='code-lang'>C++</div><pre>vector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>, <span class='num'>2</span>, <span class='num'>8</span>, <span class='num'>1</span>};\nv.<span class='fn'>push_back</span>(<span class='num'>3</span>);\n<span class='fn'>sort</span>(v.<span class='fn'>begin</span>(), v.<span class='fn'>end</span>());\n<span class='kw'>for</span> (<span class='type'>auto</span> x : v) <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>std::vector</h2><div class='code-block'><div class='code-lang'>C++</div><pre>vector&lt;<span class='type'>int</span>&gt; v = {<span class='num'>5</span>, <span class='num'>2</span>, <span class='num'>8</span>, <span class='num'>1</span>};\nv.<span class='fn'>push_back</span>(<span class='num'>3</span>);\n<span class='fn'>sort</span>(v.<span class='fn'>begin</span>(), v.<span class='fn'>end</span>());\n<span class='kw'>for</span> (<span class='type'>auto</span> x : v) <span class='cls'>cout</span> &lt;&lt; x &lt;&lt; <span class='str'>\" \"</span>;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "std::map va std::set", "ru": "std::map и std::set", "en": "std::map and std::set" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>map va set</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;map&gt;</span>\n<span class='pp'>#include</span> <span class='str'>&lt;set&gt;</span>\n\n<span class='cmt'>// map — kalit-qiymat jufti</span>\nmap&lt;<span class='type'>string</span>, <span class='type'>int</span>&gt; narxlar;\nnarxlar[<span class='str'>\"Olma\"</span>]   = <span class='num'>5000</span>;\nnarxlar[<span class='str'>\"Banan\"</span>]  = <span class='num'>7000</span>;\nnarxlar[<span class='str'>\"Uzum\"</span>]   = <span class='num'>12000</span>;\n\n<span class='cmt'>// Qidirish</span>\n<span class='kw'>if</span> (narxlar.<span class='fn'>count</span>(<span class='str'>\"Olma\"</span>)) {\n    <span class='cls'>cout</span> &lt;&lt; narxlar[<span class='str'>\"Olma\"</span>];\n}\n\n<span class='cmt'>// Aylanib chiqish</span>\n<span class='kw'>for</span> (<span class='type'>auto</span>&amp; [kalit, qiymat] : narxlar) {\n    <span class='cls'>cout</span> &lt;&lt; kalit &lt;&lt; <span class='str'>\": \"</span> &lt;&lt; qiymat &lt;&lt; <span class='cls'>endl</span>;\n}\n\n<span class='cmt'>// set — takrorlanmaydigan elementlar</span>\nset&lt;<span class='type'>int</span>&gt; s = {<span class='num'>3</span>, <span class='num'>1</span>, <span class='num'>4</span>, <span class='num'>1</span>, <span class='num'>5</span>, <span class='num'>9</span>, <span class='num'>2</span>, <span class='num'>6</span>};\n<span class='cmt'>// {1, 2, 3, 4, 5, 6, 9} — takrorlanmaydi, tartiblangan</span>\ns.<span class='fn'>insert</span>(<span class='num'>7</span>);\ns.<span class='fn'>erase</span>(<span class='num'>4</span>);\n<span class='cls'>cout</span> &lt;&lt; s.<span class='fn'>count</span>(<span class='num'>3</span>); <span class='cmt'>// 1 (bor) yoki 0 (yo'q)</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>map и set</h2><div class='code-block'><div class='code-lang'>C++</div><pre>map&lt;<span class='type'>string</span>, <span class='type'>int</span>&gt; ceny;\nceny[<span class='str'>\"Яблоко\"</span>] = <span class='num'>5000</span>;\nceny[<span class='str'>\"Банан\"</span>]  = <span class='num'>7000</span>;\n<span class='kw'>for</span> (<span class='type'>auto</span>&amp; [k, v] : ceny) <span class='cls'>cout</span> &lt;&lt; k &lt;&lt; <span class='str'>\": \"</span> &lt;&lt; v;\n\nset&lt;<span class='type'>int</span>&gt; s = {<span class='num'>3</span>,<span class='num'>1</span>,<span class='num'>4</span>,<span class='num'>1</span>,<span class='num'>5</span>}; <span class='cmt'>// {1,3,4,5}</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>map and set</h2><div class='code-block'><div class='code-lang'>C++</div><pre>map&lt;<span class='type'>string</span>, <span class='type'>int</span>&gt; prices;\nprices[<span class='str'>\"Apple\"</span>] = <span class='num'>5000</span>;\nprices[<span class='str'>\"Banana\"</span>] = <span class='num'>7000</span>;\n<span class='kw'>for</span> (<span class='type'>auto</span>&amp; [k, v] : prices) <span class='cls'>cout</span> &lt;&lt; k &lt;&lt; <span class='str'>\": \"</span> &lt;&lt; v;\n\nset&lt;<span class='type'>int</span>&gt; s = {<span class='num'>3</span>,<span class='num'>1</span>,<span class='num'>4</span>,<span class='num'>1</span>,<span class='num'>5</span>}; <span class='cmt'>// {1,3,4,5}</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            },
+            {
+              "title": { "uz": "stack, queue, priority_queue", "ru": "stack, queue, priority_queue", "en": "stack, queue, priority_queue" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>STL konteynerlar</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;stack&gt;</span>\n<span class='pp'>#include</span> <span class='str'>&lt;queue&gt;</span>\n\n<span class='cmt'>// Stack — LIFO (oxirgi kirgan, birinchi chiqadi)</span>\nstack&lt;<span class='type'>int</span>&gt; st;\nst.<span class='fn'>push</span>(<span class='num'>1</span>); st.<span class='fn'>push</span>(<span class='num'>2</span>); st.<span class='fn'>push</span>(<span class='num'>3</span>);\n<span class='cls'>cout</span> &lt;&lt; st.<span class='fn'>top</span>(); <span class='cmt'>// 3</span>\nst.<span class='fn'>pop</span>();\n<span class='cls'>cout</span> &lt;&lt; st.<span class='fn'>top</span>(); <span class='cmt'>// 2</span>\n\n<span class='cmt'>// Queue — FIFO (birinchi kirgan, birinchi chiqadi)</span>\nqueue&lt;<span class='type'>int</span>&gt; q;\nq.<span class='fn'>push</span>(<span class='num'>1</span>); q.<span class='fn'>push</span>(<span class='num'>2</span>); q.<span class='fn'>push</span>(<span class='num'>3</span>);\n<span class='cls'>cout</span> &lt;&lt; q.<span class='fn'>front</span>(); <span class='cmt'>// 1</span>\nq.<span class='fn'>pop</span>();\n<span class='cls'>cout</span> &lt;&lt; q.<span class='fn'>front</span>(); <span class='cmt'>// 2</span>\n\n<span class='cmt'>// Priority Queue — eng katta birinchi</span>\npriority_queue&lt;<span class='type'>int</span>&gt; pq;\npq.<span class='fn'>push</span>(<span class='num'>3</span>); pq.<span class='fn'>push</span>(<span class='num'>1</span>); pq.<span class='fn'>push</span>(<span class='num'>4</span>);\n<span class='cls'>cout</span> &lt;&lt; pq.<span class='fn'>top</span>(); <span class='cmt'>// 4</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>stack, queue, priority_queue</h2><div class='code-block'><div class='code-lang'>C++</div><pre>stack&lt;<span class='type'>int</span>&gt; st;\nst.<span class='fn'>push</span>(<span class='num'>1</span>); st.<span class='fn'>push</span>(<span class='num'>2</span>);\n<span class='cls'>cout</span> &lt;&lt; st.<span class='fn'>top</span>(); <span class='cmt'>// 2 — LIFO</span>\n\nqueue&lt;<span class='type'>int</span>&gt; q;\nq.<span class='fn'>push</span>(<span class='num'>1</span>); q.<span class='fn'>push</span>(<span class='num'>2</span>);\n<span class='cls'>cout</span> &lt;&lt; q.<span class='fn'>front</span>(); <span class='cmt'>// 1 — FIFO</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>stack, queue, priority_queue</h2><div class='code-block'><div class='code-lang'>C++</div><pre>stack&lt;<span class='type'>int</span>&gt; st;\nst.<span class='fn'>push</span>(<span class='num'>1</span>); st.<span class='fn'>push</span>(<span class='num'>2</span>);\n<span class='cls'>cout</span> &lt;&lt; st.<span class='fn'>top</span>(); <span class='cmt'>// 2 — LIFO</span>\n\nqueue&lt;<span class='type'>int</span>&gt; q;\nq.<span class='fn'>push</span>(<span class='num'>1</span>); q.<span class='fn'>push</span>(<span class='num'>2</span>);\n<span class='cls'>cout</span> &lt;&lt; q.<span class='fn'>front</span>(); <span class='cmt'>// 1 — FIFO</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "vector ga element qo'shish uchun?", "ru": "Как добавить элемент в vector?", "en": "How to add an element to a vector?" },
+          "opts": { "uz": ["add()","append()","push_back()","insert()"], "ru": ["add()","append()","push_back()","insert()"], "en": ["add()","append()","push_back()","insert()"] },
+          "correct": 2,
+          "explain": { "uz": "push_back() vector oxiriga element qo'shadi.", "ru": "push_back() добавляет элемент в конец вектора.", "en": "push_back() adds an element to the end of a vector." }
+        },
+        {
+          "q": { "uz": "std::map qanday saralangan?", "ru": "Как отсортирован std::map?", "en": "How is std::map sorted?" },
+          "opts": { "uz": ["Qo'shilish tartibida","Kalitlar bo'yicha o'sish tartibida","Qiymatlar bo'yicha","Saralanmagan"], "ru": ["По порядку вставки","По ключам по возрастанию","По значениям","Не отсортирован"], "en": ["Insertion order","By keys ascending","By values","Unsorted"] },
+          "correct": 1,
+          "explain": { "uz": "std::map kalitlar bo'yicha o'sish tartibida avtomatik saralanadi.", "ru": "std::map автоматически сортируется по ключам по возрастанию.", "en": "std::map is automatically sorted by keys in ascending order." }
+        },
+        {
+          "q": { "uz": "Stack qanday ishlaydi?", "ru": "По какому принципу работает Stack?", "en": "What is the working principle of Stack?" },
+          "opts": { "uz": ["FIFO","LIFO","Random","Sorted"], "ru": ["FIFO","LIFO","Случайный","Отсортированный"], "en": ["FIFO","LIFO","Random","Sorted"] },
+          "correct": 1,
+          "explain": { "uz": "Stack — LIFO (Last In First Out): oxirgi kirgan birinchi chiqadi.", "ru": "Stack — LIFO (Last In First Out): последний вошёл — первый вышел.", "en": "Stack — LIFO (Last In First Out): last in, first out." }
+        },
+        {
+          "q": { "uz": "set konteynerida takrorlanuvchi elementlar bo'ladimi?", "ru": "Могут ли в set быть повторяющиеся элементы?", "en": "Can a set have duplicate elements?" },
+          "opts": { "uz": ["Ha","Yo'q","Faqat 2 ta","Faqat 0 va 1"], "ru": ["Да","Нет","Только 2","Только 0 и 1"], "en": ["Yes","No","Only 2","Only 0 and 1"] },
+          "correct": 1,
+          "explain": { "uz": "set faqat noyob (unique) elementlarni saqlaydi.", "ru": "set хранит только уникальные элементы.", "en": "A set stores only unique elements." }
+        },
+        {
+          "q": { "uz": "vector.size() nima qaytaradi?", "ru": "Что возвращает vector.size()?", "en": "What does vector.size() return?" },
+          "opts": { "uz": ["Birinchi elementni","Elementlar sonini","Sig'imni","Oxirgi elementni"], "ru": ["Первый элемент","Количество элементов","Ёмкость","Последний элемент"], "en": ["First element","Number of elements","Capacity","Last element"] },
+          "correct": 1,
+          "explain": { "uz": "size() — vectordagi hozirgi elementlar sonini qaytaradi.", "ru": "size() возвращает текущее количество элементов в векторе.", "en": "size() returns the current number of elements in the vector." }
+        },
+        {
+          "q": { "uz": "map.count(key) nima qaytaradi?", "ru": "Что возвращает map.count(key)?", "en": "What does map.count(key) return?" },
+          "opts": { "uz": ["Qiymatni","Kalitning indeksini","0 yoki 1 (bor/yo'q)","Elementlar soni"], "ru": ["Значение","Индекс ключа","0 или 1 (есть/нет)","Количество элементов"], "en": ["The value","Index of key","0 or 1 (exists/not)","Number of elements"] },
+          "correct": 2,
+          "explain": { "uz": "map.count(key) — kalit mavjud bo'lsa 1, bo'lmasa 0 qaytaradi.", "ru": "map.count(key) возвращает 1, если ключ есть, иначе 0.", "en": "map.count(key) returns 1 if key exists, otherwise 0." }
+        }
+      ]
+    },
+    {
+      "id": "templates",
+      "icon": "🎯",
+      "color": "#ff375f",
+      "bg": "rgba(255,55,95,0.15)",
+      "level": "advanced",
+      "badge": "new",
+      "name": { "uz": "Shablonlar (Templates)", "ru": "Шаблоны (Templates)", "en": "Templates" },
+      "desc": { "uz": "Function template, class template, generic dasturlash", "ru": "Шаблон функции, класса, обобщённое программирование", "en": "Function template, class template, generic programming" },
+      "lessons": [
+        {
+          "id": "t1",
+          "title": { "uz": "Template asoslari", "ru": "Основы шаблонов", "en": "Template basics" },
+          "time": 14,
+          "steps": [
+            {
+              "title": { "uz": "Function template", "ru": "Шаблон функции", "en": "Function template" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Template</h2><p class='lesson-text'>Template — turga bog'liq bo'lmagan umumiy kod yozish imkoniyati.</p><div class='code-block'><div class='code-lang'>C++</div><pre><span class='cmt'>// Funksiya shablon</span>\n<span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\nT <span class='fn'>max_son</span>(T a, T b) {\n    <span class='kw'>return</span> (a &gt; b) ? a : b;\n}\n\n<span class='cmt'>// Istalgan tur bilan ishlaydi</span>\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>max_son</span>(<span class='num'>3</span>, <span class='num'>7</span>);        <span class='cmt'>// int: 7</span>\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>max_son</span>(<span class='num'>3.14</span>, <span class='num'>2.71</span>); <span class='cmt'>// double: 3.14</span>\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>max_son</span>(<span class='str'>'Z'</span>, <span class='str'>'A'</span>);   <span class='cmt'>// char: Z</span>\n\n<span class='cmt'>// Ko'p parametrli template</span>\n<span class='kw'>template</span>&lt;<span class='kw'>typename</span> T, <span class='kw'>typename</span> U&gt;\n<span class='type'>auto</span> <span class='fn'>qo_sh</span>(T a, U b) {\n    <span class='kw'>return</span> a + b;\n}\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>qo_sh</span>(<span class='num'>3</span>, <span class='num'>3.14</span>); <span class='cmt'>// 6.14</span>\n\n<span class='cmt'>// Sinf shablon</span>\n<span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\n<span class='kw'>class</span> <span class='cls'>Juft</span> {\n<span class='kw'>public</span>:\n    T birinchi, ikkinchi;\n    <span class='fn'>Juft</span>(T a, T b) : birinchi(a), ikkinchi(b) {}\n    T <span class='fn'>sum</span>() { <span class='kw'>return</span> birinchi + ikkinchi; }\n};\n\n<span class='cls'>Juft</span>&lt;<span class='type'>int</span>&gt; j1(<span class='num'>3</span>, <span class='num'>4</span>);\n<span class='cls'>cout</span> &lt;&lt; j1.<span class='fn'>sum</span>(); <span class='cmt'>// 7</span>\n<span class='cls'>Juft</span>&lt;<span class='type'>double</span>&gt; j2(<span class='num'>1.5</span>, <span class='num'>2.5</span>);\n<span class='cls'>cout</span> &lt;&lt; j2.<span class='fn'>sum</span>(); <span class='cmt'>// 4.0</span></pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Шаблоны</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\nT <span class='fn'>maksimum</span>(T a, T b) {\n    <span class='kw'>return</span> (a &gt; b) ? a : b;\n}\n\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>maksimum</span>(<span class='num'>3</span>, <span class='num'>7</span>);      <span class='cmt'>// 7</span>\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>maksimum</span>(<span class='num'>3.14</span>, <span class='num'>2.71</span>);<span class='cmt'>// 3.14</span>\n\n<span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\n<span class='kw'>class</span> <span class='cls'>Para</span> {\n<span class='kw'>public</span>:\n    T pervyy, vtoroy;\n    T <span class='fn'>summa</span>() { <span class='kw'>return</span> pervyy + vtoroy; }\n};</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Templates</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\nT <span class='fn'>maximum</span>(T a, T b) {\n    <span class='kw'>return</span> (a &gt; b) ? a : b;\n}\n\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>maximum</span>(<span class='num'>3</span>, <span class='num'>7</span>);       <span class='cmt'>// 7</span>\n<span class='cls'>cout</span> &lt;&lt; <span class='fn'>maximum</span>(<span class='num'>3.14</span>, <span class='num'>2.71</span>); <span class='cmt'>// 3.14</span>\n\n<span class='kw'>template</span>&lt;<span class='kw'>typename</span> T&gt;\n<span class='kw'>class</span> <span class='cls'>Pair</span> {\n<span class='kw'>public</span>:\n    T first, second;\n    T <span class='fn'>sum</span>() { <span class='kw'>return</span> first + second; }\n};</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "Template nima uchun ishlatiladi?", "ru": "Для чего используются шаблоны?", "en": "What are templates used for?" },
+          "opts": { "uz": ["Kod xavfsizligi uchun","Tur mustaqil umumiy kod yozish uchun","Rekursiya uchun","Polimorfizm uchun"], "ru": ["Безопасность кода","Написание обобщённого кода без привязки к типу","Для рекурсии","Для полиморфизма"], "en": ["Code security","Writing type-independent generic code","For recursion","For polymorphism"] },
+          "correct": 1,
+          "explain": { "uz": "Template — turga bog'liq bo'lmagan umumiy funksiya va sinflar yozish imkonini beradi.", "ru": "Шаблоны позволяют писать обобщённый код, независимый от типа данных.", "en": "Templates allow writing generic code that is independent of data types." }
+        },
+        {
+          "q": { "uz": "template<typename T> da T nima?", "ru": "Что такое T в template<typename T>?", "en": "What is T in template<typename T>?" },
+          "opts": { "uz": ["Tur nomi (ixtiyoriy)","int turi","Faqat T nomlanishi mumkin","Xatolik"], "ru": ["Имя типа (произвольное)","Тип int","Только T","Ошибка"], "en": ["Type name (arbitrary)","The int type","Must be T","An error"] },
+          "correct": 0,
+          "explain": { "uz": "T — shartli tur parametri, istalgan nom bilan almashtirilishi mumkin.", "ru": "T — условный параметр типа, может иметь любое имя.", "en": "T is a type parameter placeholder, it can have any name." }
+        },
+        {
+          "q": { "uz": "STL vector ichida template ishlatadimi?", "ru": "Использует ли STL vector шаблоны?", "en": "Does STL vector use templates?" },
+          "opts": { "uz": ["Yo'q","Ha, vector<T> — template sinf","Faqat int uchun","Faqat pointer uchun"], "ru": ["Нет","Да, vector<T> — шаблонный класс","Только для int","Только для указателей"], "en": ["No","Yes, vector<T> is a template class","Only for int","Only for pointers"] },
+          "correct": 1,
+          "explain": { "uz": "vector<T> — template sinf. Shuning uchun vector<int>, vector<string> ishlaydi.", "ru": "vector<T> — шаблонный класс, поэтому работает vector<int>, vector<string>.", "en": "vector<T> is a template class, hence vector<int>, vector<string> etc. all work." }
+        }
+      ]
+    },
+    {
+      "id": "exceptions",
+      "icon": "🛡️",
+      "color": "#ffd60a",
+      "bg": "rgba(255,214,10,0.15)",
+      "level": "intermediate",
+      "badge": "",
+      "name": { "uz": "Istisnolar (Exceptions)", "ru": "Исключения (Exceptions)", "en": "Exceptions" },
+      "desc": { "uz": "try/catch/throw, exception xavfsizligi", "ru": "try/catch/throw, безопасность исключений", "en": "try/catch/throw, exception safety" },
+      "lessons": [
+        {
+          "id": "e1",
+          "title": { "uz": "try/catch/throw", "ru": "try/catch/throw", "en": "try/catch/throw" },
+          "time": 12,
+          "steps": [
+            {
+              "title": { "uz": "Istisnolar", "ru": "Исключения", "en": "Exceptions" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Istisnolar bilan ishlash</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;stdexcept&gt;</span>\n\n<span class='type'>double</span> <span class='fn'>bo_lish</span>(<span class='type'>double</span> a, <span class='type'>double</span> b) {\n    <span class='kw'>if</span> (b == <span class='num'>0</span>) {\n        <span class='kw'>throw</span> runtime_error(<span class='str'>\"Nolga bo'lish xatosi!\"</span>);\n    }\n    <span class='kw'>return</span> a / b;\n}\n\n<span class='type'>int</span> <span class='fn'>main</span>() {\n    <span class='kw'>try</span> {\n        <span class='cls'>cout</span> &lt;&lt; <span class='fn'>bo_lish</span>(<span class='num'>10</span>, <span class='num'>2</span>);  <span class='cmt'>// 5</span>\n        <span class='cls'>cout</span> &lt;&lt; <span class='fn'>bo_lish</span>(<span class='num'>10</span>, <span class='num'>0</span>);  <span class='cmt'>// xato!</span>\n    } <span class='kw'>catch</span> (<span class='kw'>const</span> runtime_error&amp; e) {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Xato: \"</span> &lt;&lt; e.<span class='fn'>what</span>();\n    } <span class='kw'>catch</span> (...) {\n        <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Noma'lum xato\"</span>;\n    }\n    <span class='cls'>cout</span> &lt;&lt; <span class='str'>\"Dastur davom etmoqda\"</span>;\n    <span class='kw'>return</span> <span class='num'>0</span>;\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div><div class='lesson-note'><p>💡 Standart istisno turlari: runtime_error, logic_error, out_of_range, invalid_argument, bad_alloc</p></div>",
+                "ru": "<h2 class='lesson-section-title'>Исключения</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>double</span> <span class='fn'>delenie</span>(<span class='type'>double</span> a, <span class='type'>double</span> b) {\n    <span class='kw'>if</span> (b == <span class='num'>0</span>)\n        <span class='kw'>throw</span> runtime_error(<span class='str'>\"Деление на ноль!\"</span>);\n    <span class='kw'>return</span> a / b;\n}\n\n<span class='kw'>try</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>delenie</span>(<span class='num'>10</span>, <span class='num'>0</span>);\n} <span class='kw'>catch</span> (<span class='kw'>const</span> exception&amp; e) {\n    <span class='cls'>cout</span> &lt;&lt; e.<span class='fn'>what</span>();\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>Exceptions</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='type'>double</span> <span class='fn'>divide</span>(<span class='type'>double</span> a, <span class='type'>double</span> b) {\n    <span class='kw'>if</span> (b == <span class='num'>0</span>)\n        <span class='kw'>throw</span> runtime_error(<span class='str'>\"Division by zero!\"</span>);\n    <span class='kw'>return</span> a / b;\n}\n\n<span class='kw'>try</span> {\n    <span class='cls'>cout</span> &lt;&lt; <span class='fn'>divide</span>(<span class='num'>10</span>, <span class='num'>0</span>);\n} <span class='kw'>catch</span> (<span class='kw'>const</span> exception&amp; e) {\n    <span class='cls'>cout</span> &lt;&lt; e.<span class='fn'>what</span>();\n}</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "try/catch nima uchun ishlatiladi?", "ru": "Для чего используется try/catch?", "en": "What is try/catch used for?" },
+          "opts": { "uz": ["Tsikl uchun","Xatolarni ushlash va qayta ishlash","Funksiya e'loni","Sinflar uchun"], "ru": ["Для цикла","Перехват и обработка ошибок","Объявление функции","Для классов"], "en": ["For loops","Catching and handling errors","Function declaration","For classes"] },
+          "correct": 1,
+          "explain": { "uz": "try/catch — istisnolarni ushlash va xatolarni qayta ishlash uchun.", "ru": "try/catch используется для перехвата и обработки исключений.", "en": "try/catch is used to catch and handle exceptions." }
+        },
+        {
+          "q": { "uz": "throw nima qiladi?", "ru": "Что делает throw?", "en": "What does throw do?" },
+          "opts": { "uz": ["Dasturni o'chiradi","Istisno holatini chiqaradi","Qiymat qaytaradi","Tsikldan chiqadi"], "ru": ["Завершает программу","Выбрасывает исключение","Возвращает значение","Выходит из цикла"], "en": ["Terminates program","Throws an exception","Returns a value","Exits a loop"] },
+          "correct": 1,
+          "explain": { "uz": "throw — istisno holatini chiqaradi, catch bloki uni ushlaydi.", "ru": "throw выбрасывает исключение, которое перехватывает catch.", "en": "throw raises an exception that is caught by a catch block." }
+        },
+        {
+          "q": { "uz": "catch(...) nima ushlaydi?", "ru": "Что перехватывает catch(...)?", "en": "What does catch(...) catch?" },
+          "opts": { "uz": ["Faqat runtime_error","Faqat string xatolar","Barcha turdagi istisnolar","Hech narsa"], "ru": ["Только runtime_error","Только строковые ошибки","Все типы исключений","Ничего"], "en": ["Only runtime_error","Only string errors","All types of exceptions","Nothing"] },
+          "correct": 2,
+          "explain": { "uz": "catch(...) — barcha turdagi istisnolarni ushlaydi (catch-all).", "ru": "catch(...) перехватывает исключения любого типа.", "en": "catch(...) catches exceptions of any type (catch-all)." }
+        }
+      ]
+    },
+    {
+      "id": "fileio",
+      "icon": "💾",
+      "color": "#30d158",
+      "bg": "rgba(48,209,88,0.12)",
+      "level": "intermediate",
+      "badge": "",
+      "name": { "uz": "Fayl bilan ishlash", "ru": "Работа с файлами", "en": "File I/O" },
+      "desc": { "uz": "fstream, ofstream, ifstream, binary fayl", "ru": "fstream, ofstream, ifstream, бинарные файлы", "en": "fstream, ofstream, ifstream, binary files" },
+      "lessons": [
+        {
+          "id": "fi1",
+          "title": { "uz": "Fayl o'qish va yozish", "ru": "Чтение и запись файлов", "en": "Reading and writing files" },
+          "time": 13,
+          "steps": [
+            {
+              "title": { "uz": "ofstream va ifstream", "ru": "ofstream и ifstream", "en": "ofstream and ifstream" },
+              "content": {
+                "uz": "<h2 class='lesson-section-title'>Fayl bilan ishlash</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;fstream&gt;</span>\n\n<span class='cmt'>// Faylga yozish</span>\nofstream yozuvchi(<span class='str'>\"matn.txt\"</span>);\n<span class='kw'>if</span> (yozuvchi.<span class='fn'>is_open</span>()) {\n    yozuvchi &lt;&lt; <span class='str'>\"Salom, fayl!\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    yozuvchi &lt;&lt; <span class='str'>\"Ikkinchi qator\"</span> &lt;&lt; <span class='cls'>endl</span>;\n    yozuvchi.<span class='fn'>close</span>();\n}\n\n<span class='cmt'>// Fayldan o'qish</span>\nifstream o_quvchi(<span class='str'>\"matn.txt\"</span>);\n<span class='type'>string</span> qator;\n<span class='kw'>while</span> (getline(o_quvchi, qator)) {\n    <span class='cls'>cout</span> &lt;&lt; qator &lt;&lt; <span class='cls'>endl</span>;\n}\no_quvchi.<span class='fn'>close</span>();\n\n<span class='cmt'>// fstream — ikkalasi ham</span>\nfstream fayl(<span class='str'>\"data.txt\"</span>, ios::<span class='fn'>in</span> | ios::<span class='fn'>out</span> | ios::<span class='fn'>app</span>);\nfayl &lt;&lt; <span class='str'>\"Qo'shilgan\"</span>;\nfayl.<span class='fn'>close</span>();</pre><button class='code-copy' onclick='copyCode(this)'>📋 Nusxa</button></div>",
+                "ru": "<h2 class='lesson-section-title'>Работа с файлами</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;fstream&gt;</span>\n\nofstream zapis(<span class='str'>\"text.txt\"</span>);\nzapis &lt;&lt; <span class='str'>\"Привет, файл!\"</span> &lt;&lt; <span class='cls'>endl</span>;\nzapis.<span class='fn'>close</span>();\n\nifstream chtenie(<span class='str'>\"text.txt\"</span>);\n<span class='type'>string</span> stroka;\n<span class='kw'>while</span>(getline(chtenie, stroka))\n    <span class='cls'>cout</span> &lt;&lt; stroka;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Копировать</button></div>",
+                "en": "<h2 class='lesson-section-title'>File I/O</h2><div class='code-block'><div class='code-lang'>C++</div><pre><span class='pp'>#include</span> <span class='str'>&lt;fstream&gt;</span>\n\nofstream writer(<span class='str'>\"text.txt\"</span>);\nwriter &lt;&lt; <span class='str'>\"Hello, file!\"</span> &lt;&lt; <span class='cls'>endl</span>;\nwriter.<span class='fn'>close</span>();\n\nifstream reader(<span class='str'>\"text.txt\"</span>);\n<span class='type'>string</span> line;\n<span class='kw'>while</span>(getline(reader, line))\n    <span class='cls'>cout</span> &lt;&lt; line;</pre><button class='code-copy' onclick='copyCode(this)'>📋 Copy</button></div>"
+              }
+            }
+          ]
+        }
+      ],
+      "quizzes": [
+        {
+          "q": { "uz": "Faylga yozish uchun qaysi klass?", "ru": "Какой класс используется для записи в файл?", "en": "Which class is used for writing to a file?" },
+          "opts": { "uz": ["ifstream","ofstream","fstream","iostream"], "ru": ["ifstream","ofstream","fstream","iostream"], "en": ["ifstream","ofstream","fstream","iostream"] },
+          "correct": 1,
+          "explain": { "uz": "ofstream (output file stream) — faylga yozish uchun.", "ru": "ofstream (output file stream) — для записи в файл.", "en": "ofstream (output file stream) is for writing to files." }
+        },
+        {
+          "q": { "uz": "Fayldan o'qish uchun qaysi klass?", "ru": "Какой класс используется для чтения из файла?", "en": "Which class is used for reading from a file?" },
+          "opts": { "uz": ["ofstream","fstream","ifstream","iostream"], "ru": ["ofstream","fstream","ifstream","iostream"], "en": ["ofstream","fstream","ifstream","iostream"] },
+          "correct": 2,
+          "explain": { "uz": "ifstream (input file stream) — fayldan o'qish uchun.", "ru": "ifstream (input file stream) — для чтения из файла.", "en": "ifstream (input file stream) is for reading from files." }
+        },
+        {
+          "q": { "uz": "Fayl tugaganlimi tekshirish uchun?", "ru": "Как проверить конец файла?", "en": "How to check for end of file?" },
+          "opts": { "uz": ["file.empty()","file.end()","file.eof()","file.close()"], "ru": ["file.empty()","file.end()","file.eof()","file.close()"], "en": ["file.empty()","file.end()","file.eof()","file.close()"] },
+          "correct": 2,
+          "explain": { "uz": "eof() — fayl oxiriga yetilganligini tekshiradi (end of file).", "ru": "eof() проверяет конец файла (end of file).", "en": "eof() checks for end of file." }
+        }
+      ]
+    }
+  ],
+  "leaderboard": [
+    { "rank": 1, "name": "Dilnoza T.", "pts": 4820, "emoji": "👑", "color": "var(--ios-yellow)" },
+    { "rank": 2, "name": "Jasur K.", "pts": 4150, "emoji": "🥈", "color": "var(--ios-text3)" },
+    { "rank": 3, "name": "Malika R.", "pts": 3870, "emoji": "🥉", "color": "var(--ios-orange)" },
+    { "rank": 4, "name": { "uz": "Siz", "ru": "Вы", "en": "You" }, "pts": 1240, "emoji": "⭐", "color": "var(--ios-blue)", "isMe": true },
+    { "rank": 5, "name": "Sherzod N.", "pts": 980, "emoji": "🔥", "color": "var(--ios-red)" },
+    { "rank": 6, "name": "Gulnora A.", "pts": 740, "emoji": "💫", "color": "var(--ios-purple)" },
+    { "rank": 7, "name": "Bobur M.", "pts": 620, "emoji": "🚀", "color": "var(--ios-green)" },
+    { "rank": 8, "name": "Zulfiya H.", "pts": 480, "emoji": "🌟", "color": "var(--ios-teal)" },
+    { "rank": 9, "name": "Otabek S.", "pts": 340, "emoji": "💎", "color": "var(--ios-indigo)" },
+    { "rank": 10, "name": "Kamola B.", "pts": 210, "emoji": "🎯", "color": "var(--ios-pink)" }
+  ]
+}
